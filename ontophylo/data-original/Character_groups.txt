@@ -1,0 +1,18 @@
+Silva_Moreira matrix 
+Maple palp: 1 – 127
+Female genitalia: 128 -158
+Prosoma: 159 – 188 and 196 -199
+Famle palp: 189 -195
+Legs: 200 – 226
+Abdomen: 227 – 250
+Behaviour: 251 – 256
+
+
+DataS1 matrix
+
+Male palp: 1 – 170
+Famale ganitalia: 171 -192
+Prosoma: 193 – 232
+Famle palp: 233 – 243
+Legs: 244 – 261
+Abdomen: 262 -266

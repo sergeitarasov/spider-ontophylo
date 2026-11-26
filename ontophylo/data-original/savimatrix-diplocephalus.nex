@@ -1,0 +1,792 @@
+#NEXUS
+[written Sun Nov 08 18:57:46 CET 2026 by Mesquite  version 3.70 (build 940) at anuis-mbp.lan/192.168.86.23]
+
+BEGIN TAXA;
+	TITLE Taxa;
+	DIMENSIONS NTAX=75;
+	TAXLABELS
+		Alioranus_chiardolae Alioranus_pastoralis Alioranus_pauper ASP230031_Araeoncus_anguineus Araeoncus_caucasicus ASP230032_Araeoncus_crassiceps Araeoncus_galeriformis BSUIO489_Araeoncus_humilis Araeoncus_vaporariorum ASP230054_Araeoncus_victorianyanzae Archaraeoncus_proscipiens Caucasopisthes_procurvatus Dactylopisthes_locketi Dactylopisthes_mirabilis ASP230072_Diastanillus_pecuarius Dicymbium_libidinosum ASP230058_Dicymbium_nigrum ASP230055_Dicymbium_tibiale ASP230006_Diplocephalus_alpinus Diplocephalus_arnoi Hemistajus_barbiger Diplocephalus_caucasicus Diplocephalus_connatus Savignia_producta Plaesiocraerus_latifrons Plaesiocraerus_sphaginicola Plaesiocraerus_ignobilis Diplocephalus_crassilobus ASP230003_Diplocephalus_cristatus Mesogeocephalus_graecus Diplocephalus_guidoi ASP230007_Diplocephalus_helleri Diplocephalus_hungaricus Diplocephalus_komposchi Diplocephalus_longicarpus Diplocephalus_lusiscus Hemistajus_marusiki Savignia_mirabilis Diplocephalus_montanus ASP230014_Diplocephalus_pavesii ASP230017_Diplocephalus_permixtus Diplocephalus_dentatus Diplocephalus_picinus Diplocephalus_subrostratus Diplocephalus_procer BSUIO1100_Diplocephalus_protuberans Diplocephalus_pseudocrassilobus Diplocephalus_rostratus Diplocephalus_transcacucasicus Diplocephalus_turcicus ASP230029_Diplocephalus_uliginosus ASP230056_Dismodicus_bifrons ASP230063_Dismodicus_elevatus Entelecara_acuminata ASP230009_Entelecara_erythropus BSUIO497_Erigonella_hiemalis Erigonella_subelevata Glyphesis_cottonae Glyphesis_nemoralis BSUIO508_Glyphesis_servulus BSUIO509_Glyphesis_taoplesius BSUIO520_Hilaira_excisa L4032_Janetschekia_monodon Linyphia_triangularis_SRR12432497 Paraglyphesis_polaris Saloca_diceros Saloca_gorapaniensis Saloca_khumbuensis Saloca_kulczynskii ASP230049_Savignia_birostra ASP230005_Savignia_frontata Savignia_harmsi Savignia_saitoi Savignia_zero Tenuiphantes_tenuis_DRR297458 
+	;
+
+END;
+
+
+BEGIN CHARACTERS;
+	TITLE  Character_Matrix;
+	DIMENSIONS  NCHAR=266;
+	FORMAT DATATYPE = STANDARD RESPECTCASE GAP = - MISSING = ? SYMBOLS = "  0 1 2 3 4 5 6 7 8 9 A B C D E";
+	CHARSTATELABELS 
+		1 'Palpal patella distal dorsal macroseta (MH77)' /  present absent,
+		2 'Palpal patella distal dorsal macroseta strength (MH78)' /  _weak_to_moderate very_strong,
+		3 'Palpal patella dorsal lenght (MH76 and F)' /  'ratio<2.0' 'ratio>2.1<3.4' 'ratio>3.5',
+		4 'Palpal tibia, prolateral trichobothria (MH73)' /  two one zero,
+		5 'Palpal tibia, retrolateral trichobothria (MH74)' /  four three two one,
+		6 'Palpal tibia, general conformation (F)' /  two_long_fingers two_short_fingers_on_broad_base one_short_finger_on_broad_base one_long_finger one_short_finger,
+		7 'pTA (Prolateral Tibialapophysis) (MH67)' /  absent present,
+		8 'Palpal tibia, prolateral sclerotised band (F)' /  absent present,
+		9 'Palpal tibia, prolateral sclerotised band, proximal width (F)' /  about_as_broad_proximally_as_distally proximally_broader_than_distally,
+		10 'Palpal tibia, prolateral sclerotised band, distal expansion (F)' /  restricted_to_prolateral_margin tip_distally_freestanding_from_the_margin,
+		11 'Palpal tibia, pseudo prolateral tibial apophysis (F)' /  absent present,
+		12 'pTA, retrobasal process (F)' /  absent 'present, blunt' 'present, pointed',
+		13 'pTA, prolateral sickle (F)' /  absent present,
+		14 'pTA distal part dorsal texture (F)' /  'hairy, like the cymbium' 'glabrous, no hairs' papillate _ridged scaled,
+		15 'pTA, papillate distal tip margin (F)' /  absent present,
+		16 'pTA, distal part tip folded inwards with elongation (F)' /  absent present,
+		17 'pTA, distal part tip folded outwards (F)' /  absent present,
+		18 'pTA, double folded (F)' /  absent present,
+		19 'pTA, distal part orientation (F)' /  distal retrolateral ventral,
+		20 'pTA, distal part form (F)' /  plane twisted,
+		21 'pTA ventral inside-tooth (F)' /  absent present,
+		22 'pTA distinct longitudinal ventral inside-ridge (F)' /  absent_or_reduced_to_a_very_minor_elevation_or_ridge distinct_ridge_present,
+		23 'pTA proximal inner ridge (F)' /  absent present,
+		24 'pTA ventral inside-papillae (F)' /  absent present,
+		25 'Palpal tibia, inter pTA-rTA, long strong macroseate (F)' /  absent present,
+		26 'Palpal tibia, inter pTA-rTA, tooth (F)' /  absent present,
+		27 'Palpal tibia, distal spines (F)' /  absent present,
+		28 'rTA (Retrolateral Tibialapophysis) (MH70)' /  absent present,
+		29 'Palpal tibia, retrolateral socket (F)' /  absent present,
+		30 'Palpal tibia, retrolateral sclerotised band (F)' /  absent present,
+		31 'rTA, distal part texture (F)' /  'hairy, like the cymbium' 'glabrous, no hairs' scaled,
+		32 'rTA, retrolateral initial orientation (F)' /  distal retrolateral towards_the_inside,
+		33 'rTA, distal part direction (F)' /  distal retrolatera prolateral,
+		34 'Palpal tibia, retrolateral marginal hair bases (F)' /  neraly_flush_with_margin distinct_bumps_arising_from_the_margin,
+		35 'Palpal tibia, retrolateral glabrous edge (F)' /  absent present,
+		36 'Palpal tibia, retrolateral thickenings, lobes or sacs (F)' /  absent present,
+		37 'Palpal tibia, retrolateral distal thickening (F)' /  absent present,
+		38 'Palpal tibia, retrolateral distal lobe (F)' /  absent present,
+		39 'Palpal tibia, retrolateral distal lobe, direction (F)' /  distal retrolateral dorsal,
+		40 'Palpal tibia, retrolateral distal lobe, size (F)' /  longer_than_broad broader_than_long,
+		41 'Palpal tibia, retrolateral sac (F)' /  absent present,
+		42 'Palpal tibia, dorsal cone-like lobe (F)' /  absent present,
+		43 'Palpal tibia, inter pTA-rTA dorsal proturberance (F)' /  absent present,
+		44 'Palpal tibia, retrolateral proximal appendix (F)' /  absent present,
+		45 'Palpal tibia, retrolateral proximal blunt sclerotised structure (F)' /  absent present,
+		46 'Palpal tibia, retrolateral proximal big broad hairy bump (F)' /  absent present,
+		47 'Palpal tibia, ventral process (MH72)' /  absent present,
+		48 'Palpal tibia, ventral process, form (F)' /  simple with_intendation curved_retrolaterally,
+		49 'Palpal tibia, ventral thin proturberance (F)' /  absent present,
+		50 'Palpal tibia, ventral thin proturberance, dimension (F)' /  narrow broad,
+		51 'Palpal tibia, ventral sclerotised band (F)' /  absent present,
+		52 'Cymbium size (MH5)' /  longer_and_wider_than_palpal_tibia_and_patella smaller_relative_to_the_size_of_the_pedipalpal_tibia_and_patella,
+		53 'Cymbial retrobasal process (MH4)' /  absent present,
+		54 'Cymbial retrobasal thin apophysis (F)' /  absent present,
+		55 'Cymbial retrobasal thin apophysis, macroseta (F)' /  absent present,
+		56 'Cymbial retrobasal thin apophysis, form (F)' /  more_or_less_round projecting_distally narrow,
+		57 'Cymbial retrobasal vertical ridge (F)' /  absent present,
+		58 'Cymbial retrobasal striated glabrous bump (F)' /  absent present,
+		59 'Cymbium retrolateral groove (MH7)' /  absent present,
+		60 'Cymbium prolateral basal glabrous apophysis (F)' /  absent present,
+		61 'Paracymbium, apophyses (MH13)' /  absent present,
+		62 'Paracymbium, retrolateral process (F)' /  absent_to_a_small_bump distinct_lobe_present,
+		63 'Paracymbium, ventral process (F)' /  absent present,
+		64 'Paracymbium, ventral process, form (F)' /  small_lobe distinct_lobe,
+		65 'Paracymbium tip, form (F)' /  continuous_with_basal_part_of_paracymbium 'narrow hook-like curved and broadened ectally',
+		66 'Paracymbium tip, with mesal elongation (F)' /  not_elongated mesally_elongated,
+		67 'Paracymbium base (MH14)' /  glabrous with_cluster_of_setae,
+		68 'Paracymbium base, number of hairs (F)' /  'glabrous, no hair' one_hair two_hairs three_hairs four five_or_more_hairs,
+		69 'Paracymbium, pubescence excluding the paracymbium base (F)' /  glabrous central_hairy_area,
+		70 'Sperm duct switchback in first loop (MH22)' /  absent present,
+		71 'Papillae on tegulum (MH20)' /  absent present,
+		72 'Protegulum (MH16)' /  absent present,
+		73 'Protegulum, form (F)' /  thick thin,
+		74 'Protegular papillae (MH17)' /  absent present,
+		75 'Tegular sac (MH19)' /  absent present,
+		76 'Tegular sac, length (F)' /  about_as_long_as_broad much_longer_than_braod,
+		77 'Suprategulum, form in distal view (F)' /  straight circular,
+		78 'mSTA (marginal suprategular apophysis) (MH34)' /  absent present,
+		79 'mSTA, position (F)' /  arising_from_the_suprategulum_or_the_sclerotised_base_of_the_column arising_from_the_column,
+		80 'mSTA, form (F)' /  staight_tooth distincly_curved_forward,
+		81 'Suprategulum diameter around column (F)' /  suprategulum_equally_broad 'clearly broader around/after the column',
+		82 'oSTA (outer ectal suprategularapophysis) (F)' /  absent present,
+		83 'oSTA, tip shape (F)' /  blunt pointed,
+		84 'iSTA (inner mesal suprategularapophysis) (F)' /  absent present,
+		85 'iSTA, form (F)' /  'short, lamelliform and blunt ' short_robust_blunt_twisted_triangle 'short, robust and blunt' 'short, blunt triangle' thin_long_with_blunt_tip very_long_with_blunt_tip pointed_flush_with_dSTA 'massive, leaf-like with a longitudinal backing' 'massive, highly sclerotised facing distally' 'short and pointed, tooth-like' 'robust, backwards facing and pointed' 'very large, flat equilateral triangle' 'big, twisted, triangular with distinct ridge' spiraled bifurcated,
+		86 'iSTA, mesal second pointy tip (F)' /  absent present,
+		87 'iSTA, massive, highly sclerotised proximal facing (F)' /  absent present,
+		88 'dSTA, initial orientation (MH31)' /  extends_distally_beyond_suprategulum extends_ventrally_from_suprategulum,
+		89 'dSTA, form (F)' /  protruding_and_covering_the_tegulum 'dirk to dagger-like' 'delicate, sigmoid' right_angled simple_straight_to_slightly_curved massive_short_sigmoid flattened_with_round_tip 'pointed, short hook' 'simple, pointed' simple_broad_with_incised_tip 'highly sclerotised, massive blunt' small_with_blunt_or_pointed_tip 'whip-like with pointed tip' membranous,
+		90 'dSTA, right angle type, kinks (F)' /  simple_roundish_right_angle simple_edgy_right_angle robust_with_second_kink,
+		91 'dSTA, flattened with round tip type, inner ridge (F)' /  without_inner_ridge with_inner_ridge,
+		92 'dSTA, simple straight to slightly curved type, tip (F)' /  blunt_to_slightly_pointed sharply_pointed,
+		93 'dSTA tip (F)' /  blunt_to_round pointed_,
+		94 'dSTA direction (F)' /  mesal distal,
+		95 'Column, orientation (F)' /  'straight, facing distally to slighly ventrally' 'twisted, facing proximally to slightly ventrally',
+		96 'Column, sclerotisation (F)' /  'absent, whole column transparent' basally_sclerotisatised_with_mesal_knob,
+		97 'Column, apophysis (F)' /  absent present,
+		98 'Embolic membrane papillae (MH41)' /  absent present,
+		99 'Embolic membrane, sclerotisation (F)' /  absent present,
+		100 'Fickert''s gland (MH64)' /  absent present,
+		101 'Terminal apophysis (MH65)' /  absent present,
+		102 'Lamella characteristica (MH66)' /  absent present,
+		103 'Radix-embolus connection (MH51)' /  continuous membranous,
+		104 'Embolus, length (MH43)' /  long short,
+		105 'Embolus, contact embolus (F)' /  absent present,
+		106 'Embolus, shape (MH44)' /  straight_to_curved spiral,
+		107 'Embolus, spiral-dimension (F)' /  'spiral in sagittal plane, divides palp into pro- and retrolateral side' 'spiral in transverse plane, divides palp into proximal and distal side' 'spiral in coronal plane, divides palp into dorsal and ventral side',
+		108 'Embolus, long robust widely curved (F)' /  absent present,
+		109 'Embolus, long robust widely curved, form (F)' /  'present, simple curve' 'present, U-shape' 'present, complex curves',
+		110 'Embolus, elongated lamella-like (F)' /  absent present,
+		111 'Embolus, elongated lamella, flattened direction (F)' /  distal_to_proximally_flattened laterally_flattened,
+		112 'Embolus, elongated, flattened form (F)' /  simple_flattened with_right_angled_distal_proturberance,
+		113 'Embolus, elongated lamella, shortened with tip fused to radix (F)' /  absent present,
+		114 'Embolus, whip-like spiralled distally with velum (F)' /  absent present,
+		115 'Embolus, transparent outgrowth (F)' /  absent present,
+		116 'Embolus, transparent outgrowth, lenght (F)' /  embolus_ends_with_transparent_outgrowth embolus_protrudes_the_transparent_outgrowth,
+		117 'Embolus, inner structure (F)' /  straight twisted,
+		118 'Embolus, initial orientation (F)' /  distal ventral proximal retrolateral,
+		119 'Embolus, distal part orientated proximad to dorsad (F)' /  in_line_with_embolus bent_proximally_to_dorsally_,
+		120 'Embolus, velum (F)' /  absent present,
+		121 'Embolus, velum, extension (F)' /  alongside_the_embolus restricted_to_a_narrowly_curved_section,
+		122 'Embolus, tip (MH45)' /  terminating_in_embolic_opening with_projection_beyond_embolic_opening,
+		123 'Embolus tip, shape (F)' /  'blunt/cut' pointed_,
+		124 'Embolus tip, narrowly curved (F)' /  absent present,
+		125 'Embolus, inner tip flag (F)' /  absent present,
+		126 'Embolic papillae (MH46)' /  absent present,
+		127 'Anterior radical process (MH55)' /  absent present,
+		128 'Ventral radical process (F)' /  absent present,
+		129 'Ventral radical process, general form (F)' /  straight twisted,
+		130 'Ventral radical process, tip shape (F)' /  blunt pointed,
+		131 'Ventral radical process, size (F)' /  smaller_to_slightly_bigger_than_the_radix much_larger_than_the_radix,
+		132 'Ventral radical process, initial orientation (F)' /  distal_ ventral,
+		133 'Ventral radical process, form (F)' /  radical_hook embolus_supporter ridged_sail massive_kinked 'robust, sclerotised with longitudinal striations' laterally_flattened_with_dorsal_facing_sclerotised_tip bifurcate_thin_sclerotised_distal_tip 'thin dorso-ventrally flattened' blunt_small_thin_short pointed_small_tooth sclerotised_radical_tooth embolic_protuberance,
+		134 'Ventral radical process, basal constriction (F)' /  absent present,
+		135 'Ventral radical process, longitudinal ridge (F)' /  absent present,
+		136 'Ventral radical process, retrolateral side process (F)' /  absent tiny_denticle pointed_distal_tip_on_horizontal_protuberance,
+		137 'Dorsal radical process (F)' /  absent present,
+		138 'Dorsal radical process, tip shape (F)' /  blunt pointed,
+		139 'Dorsal radical process, radical fold (F)' /  absent present,
+		140 'Dorsal radical process, size (F)' /  smaller_to_slightly_bigger_than_the_radix much_larger_than_the_radix,
+		141 'Dorsal radical apopysis, large flat ventrally folded (F)' /  absent present,
+		142 'Dorsal radical process, flat, simple with pointed tip (F)' /  absent present,
+		143 'Dorsal radical process, tip orientation (F)' /  ventral dorsal,
+		144 'Dorsal radical process, distinct retrolateral tooth (F)' /  absent present,
+		145 'Dorsal radical process, triangular type (F)' /  absent present,
+		146 'Dorsal radical process, triangular type, ventral ridge (F)' /  absent present,
+		147 'Dorsal radical process, triangular type, retrolateral proturberance (F)' /  absent present,
+		148 'Dorsal radical process, cramp-like (F)' /  absent present,
+		149 'Dorsal radical process, cramp-like, form (F)' /  carnous_with_blunt_tips flat_with_pointed_central_tip,
+		150 'Central radical process (F)' /  absent present,
+		151 'Central radical process, retro- to prolateral bulb-like (F)' /  absent present,
+		152 'Central radical process, dorso-ventral bulb-like (F)' /  absent present,
+		153 'Retrolateral radical process (F)' /  absent present,
+		154 'Retrolateral radical process, hook-like (F)' /  absent present,
+		155 'Prolateral radical process (F)' /  absent present,
+		156 'Prolateral radical process, form (F)' /  'thread-like' 'tooth-like',
+		157 'Basal radical process (F)' /  absent 'present, tooth-like',
+		158 'RTP (Radical tail piece) (MH52)' /  absent present,
+		159 'RTP, shape (Radical tail piece shape) (MH53)' /  straight spiraled recurved_ventrally projecting_mesally projecting_anteriorly,
+		160 'RTP, conformation (F)' /  not_twisted twisted,
+		161 'RTP, narrowing towards the tip (F)' /  absent present,
+		162 'RTP, tip massively broadened (F)' /  absent present,
+		163 'RTP, tip strongly broadened, with inner thickening (F)' /  absent present,
+		164 'RTP, basal tiny denticle (F)' /  absent present,
+		165 'RTP, basal tooth (F)' /  absent present,
+		166 'RTP, ventral to prolateral tooth (F)' /  absent present,
+		167 'RTP, dorsal to retrolateral process (F)' /  absent 'knob- to tooth-like' 'lobe-like' proximally_directed_and_pointed,
+		168 'RTP, distal tooth (F)' /  absent present,
+		169 'RTP, distal appendix (F)' /  absent present,
+		170 'Embolic division, general conformation (F)' /  unmodified 'radical tailpiece, radix and embolus form a spiral',
+		171 'Epigyne, dorsal plate scape (MH79)' /  absent present,
+		172 'Epigyne, dorsal plate anterior lobe (MH80)' /  absent present,
+		173 'Epigyne, ventral plate scape (MH81)' /  absent present,
+		174 'Epigyne, ventral plate socket (MH89)' /  absent present,
+		175 'Epigyne, dorsal plate socket (MH90)' /  absent present,
+		176 'Epigyne, bisected (MH91)' /  absent present,
+		177 'Epigyne bisected, anterior end T-like modified (F)' /  absent present,
+		178 'Epigyne bisectied, T-like modification form (F)' /  terminated continuing_below_margin,
+		179 'Epigyne bisectied, posterior half flush or triangularly split (F)' /  flush distinct_triangularly_split,
+		180 'Epigyne bisectied, anterior end of ventral plate roundly broadened below surface (F)' /  absent present,
+		181 'Epigyne, lip-like bisection margins (F).' /  not_rising_ventrally 'protruding lip-like ventrally',
+		182 'Epigyne, oval-shaped (F)' /  absent present,
+		183 'Epigyne, glabrous ventrally protruding bisection margins (F)' /  absent present,
+		184 'Epigyne, glabrous ventral bisection margins, form (F)' /  round 'hook-like',
+		185 'Epigyne, ventral plate with paired inner longitudinal narrow lobes (F)' /  absent present,
+		186 'Epigyne, dorsal plate orientation (MH93)' /  position_of_dorsal_plate_entirely_dorsal_to_ventral_plate 'dorsal plate extends anteriorly, flush with ventral plate',
+		187 'Epigyne, in aboral view, dorsal to ventral plate contact (F)' /  dorsal_plate_flush_with_ventral_plate dorsal_plate_separated_to_the_ventral_plate,
+		188 'Epigyne, ventral plate posterior tip turned anteriorly (F)' /  absent present,
+		189 'Epigyne, ventral plate folded anteriorly (F)' /  absent present,
+		190 'Copulatory duct encapsulation (MH95)' /  absent present,
+		191 'Spermathecae shape (MH98)' /  round_to_slightly_oblong strongly_oblong,
+		192 'Fertilization duct orientation (MH99)' /  posterior mesal anterior dorsal,
+		193 'Sternum, texture (F)' /  smooth _rough,
+		194 'Sternum, punctuation (F)' /  absent present,
+		195 'Clypeus, texture (MH112)' /  nearly_smooth squamate,
+		196 'Inter AME-PME hairs, arrangement (F)' /  'random to uniform, not densly packed' densly_packed_in_longitudinal_line,
+		197 'Diagonal flattened cephalic frons (F)' /  absent present,
+		198 'Cephalic region, slightly raised (F)' /  absent present,
+		199 'Cephalic region, entirely raised dorsally (MH101)' /  not_raised raised,
+		200 'Cephalic region, entirely raised forwardly (F)' /  not_raised raised,
+		201 'Cephalic region, AME position (F)' /  more_or_less_above_the_clypeus_margin anterior_to_the_clypeus_margin posterior_to_the_clypeus_margin,
+		202 'Cephalic PME lobe (MH102)' /  absent present,
+		203 'Cephalic PME-lobe, form (F)' /  broad narrow,
+		204 'Cephalic post-PME lobe (MH103)' /  absent present,
+		205 'Cephalic inter AME-PME lobe (MH104)' /  absent present,
+		206 'Cephalic clypeal lobe (MH105)' /  absent present,
+		207 'Cephalic AME lobe (MH106)' /  absent present,
+		208 'Cephalic semi post-PME lobe (F)' /  absent present,
+		209 'Cephalic AME lobe in contact with PME lobe (F)' /  separated in_contact,
+		210 'Cephalic sulci on sides of prosoma (MH108)' /  absent present,
+		211 'Cephalic pits (MH109)' /  absent present,
+		212 'Cephalic lateral dark spot or stripe (F)' /  absent spot_or_stripe,
+		213 'Cephalic lateral dark spot or stripe, pores (F)' /  absent present,
+		214 'Cephalic cuticular pores (MH110)' /  rare common,
+		215 'Prosoma texture (F)' /  'smooth, shiny' 'sculptured, as snake or ray skin, very regualar' 'rough, irregular, smoother than state 1',
+		216 'Cheliceral stridulatory striae, form (MH117)' /  ridged scaly imbricated,
+		217 'Cheliceral stridulatory striae, rows (MH118)' /  widely_and_evenly_spaced compressed_proximally compressed_distally compressed_and_evenly_spaced 'compressed proximally and distally, widely spaced centrally',
+		218 'Cheliceral stridulatory striae, ridges (MH119)' /  absent present,
+		219 'Cheliceral setal bases on front-lateral face (MH120)' /  nearly_flush_with_chelicerae_to_small_bumps formed_into_distinct_bumps 'greatly enlarged and tooth-like',
+		220 'Cheliceral fang furrow (MH122)' /  narrow wide_and_flat_to_concave,
+		221 'Cheliceral lateral bulge (F)' /  absent present,
+		222 'Endites (MH125)' /  smooth tuberculate,
+		223 'Booklung covers (MH154)' /  rugose grooved squamate nearly_smooth,
+		224 'Abdomen with dorsal scutum (MH155)' /  absent present,
+		225 'Tibia I with hooked bristles (F)' /  absent present,
+		226 'Eyepattern (F)' /  different_distances distance_between_eyes_equal_to_PME_diameter distance_between_eyes_smaller_than_PME_diameter distance_between_eyes_larger_than_PME_diameter,
+		227 'Eyepattern, posterior row (F)' /  straight procurv recurv,
+		228 'Eyesize anterior row (F)' /  'AME = ALE (diameter)' 'AME < ALE (diameter)',
+		229 'Eyesize posterior row (F)' /  'PME = PLE (diameter)' 'PME < PLE (diameter)',
+		230 'Clypeal seate (MH113)' /  hirsute only_one_seta_below_the_AMEs,
+		231 'Supplementary clypeal hairs (F)' /  absent present,
+		232 'Cheliceral teeth, retrolateral margin of fang furrow (MH123)' /  three four_or_more,
+		233 'Palpal tarsus claw (MH126)' /  present absent,
+		234 'Palpal tarsus proximal dorsomesal macrosetae (MH127)' /  absent present,
+		235 'Palpal tarsus distal dorsomesal macrosetae (MH128)' /  absent present_,
+		236 'Palpal tarsus proximal dorsoectal macrosetae (MH129)' /  absent present,
+		237 'Palpal tarsus distal dorsoectal macrosetae (MH130)' /  absent present_,
+		238 'Palpal tarsus ventromesal macrosetae (MH131)' /  zero two three four five_or_six,
+		239 'Palpal tarsus ventroectal macrosetae (MH132)' /  zero one two three,
+		240 'Palpal metatarsus distal dorsal macrosetae (F)' /  absent present,
+		241 'Palpal metatarsus distal dorsomesal macrosetae (F)' /  absent present,
+		242 'Palpal metatarsus distal mesal macrosetae (F)' /  absent present,
+		243 'Palpal metatarsus dorsal trichobothria (F)' /  zero one two three_or_more,
+		244 'Femur I prolateral macroseta(ae) (MH135)' /  absent present,
+		245 'Tibia I proximal dorsal macroseta (MH136)' /  absent present,
+		246 'Tibia I distal dorsal macroseta (MH137)' /  absent present,
+		247 'Tibia II proximal dorsal macroseta (MH138)' /  absent present,
+		248 'Tibia II distal dorsal macroseta (MH139)' /  absent present,
+		249 'Tibia III proximal dorsal macroseta (MH140)' /  absent present,
+		250 'Tibia III distal dorsal macroseta (MH141)' /  absent present,
+		251 'Tibia IV proximal dorsal macroseta (MH142)' /  absent present,
+		252 'Tibia IV distal dorsal macroseta (MH143)' /  absent present,
+		253 'Tibia I prolateral macroseta(ae) (MH144)' /  absent present,
+		254 'Tibia I retrolateral macroseta(ae) (MH145)' /  absent present,
+		255 'Tibia I ventral macroseta(ae) (MH146)' /  absent present,
+		256 'Metatarsus I dorsal macroseta(ae) (MH147)' /  absent present,
+		257 'Metatarsus I prolateral macroseta(ae) (MH148)' /  absent present,
+		258 'Metatarsus I retrolateral macroseta(ae) (MH149)' /  absent present,
+		259 'Metatarsus I ventral macroseta(ae) (MH150)' /  absent present,
+		260 'Metatarus IV trichobothrium (MH152)' /  absent present,
+		261 'Metatarsus I, trichbothrium position (F)' /  proximal_third central_third distal_third,
+		262 'Median tracheal trunks (MH157)' /  unbranched branched,
+		263 'Median tracheal trunks width (MH159)' /  about_as_wide_as_laterals much_wider_than_laterals,
+		264 'Median tracheal trunk length (MH160)' /  restricted_to_abdomen pass_through_pedicel_into_prosoma,
+		265 'Aggregate-flagelliform triplet in male PLS (MH166)' /  absent 'present, at least in part',
+		266 'Epiandrous gland spigots (MH169)' /  absent present ; 
+	MATRIX
+	Alioranus_chiardolae             100134110000010000100000000000---000-------0000-0-1100--0000000-00120011010-010000-0---1?---11?00?0000011--0-0---00-0000-0100000--------0------------0--0-0-01000000000000000000---------0--010?1000010000-000000000-?003?1001200201010111000220113011111010000000001?????
+	Alioranus_pastoralis             0-0134110000010000000000000000---000-------0000-0-1000--0010000-10110011010-10--00-13001B---0000010000011--0-0---00-0000-0100000--------0------------0--0-1001000000000000000000---------0--01?10010010000-000000000-10030000030020001011100022101201111101000000000111110
+	Alioranus_pauper                 0-0134110000010000100000000000---000-------0000-0-1000--0010000-10110011010-10--00-13001B---01000?0000011--0-0---00-0100-0000011010050000------------0--0-1001000000000000000000---------0--0?0?1000010010-000000000-?203?0000310211010111000221012011111010000000001?????
+	ASP230031_Araeoncus_anguineus              0-1122110000010000100001000001---00101000000000-101001001010001010120000--11110000-1900131--110000000000012100---00-1300-0110011011131120------------0--0-0-010100010120000000011000000-000000010010000110-000000000-?120?0000200111010111000221113011111010000000001?????
+	Araeoncus_caucasicus             101122110000010000100001000000---00101100000000-101001001010000-10110000--10110000-0---132--110000000000012110---00-1300-0100011011131120------------0--0-0-010100000020000000010-00000-00?00?0?0000000110-000000000-?021?0000200???????????????????11111010000000001?????
+	ASP230032_Araeoncus_crassiceps             0-1122110000010000000001000001---00101100000000-101001001010001010120000--11110000-1900131--110000000000012110---00-1300-0110011011131120------------0--0-0-010100010120000000011000000-000000010000001010-000000000-122000000?001010101110002211130111110100000000011111?
+	Araeoncus_galeriformis           0-1122111000010000110000000001---00100--0100000-111001101010001010110000--10110000-0---131--11000?000000010100---00-1300-010101101115010110100-00000-0--0-0-010100010120000000010-00000-00000?0?0000000010-000100000-?020?0000200111010111000221113011111010000000001?????
+	BSUIO489_Araeoncus_humilis                0-1122110000010000100000000000---00101100000000-100001000010000-10110000--10110000-0---130--110000000000010120---00-130110110011011130110------------0--0-0-010100000020000000010-10000-000000110000010010-000000000-10210000020111101011100022101201111101000000000111110
+	Araeoncus_vaporariorum           0-1122110000010000100001000001---00101000000000-101001001010001010130000--11110000-0---131--110000000000012100---00-1300-0110011011131120------------0--0-0-010100010120000000011000000-000000010000000010-000000000-?120?0000200111010111000221113011111010000000001?????
+	ASP230054_Araeoncus_victorianyanzae        101132110100010000110001000001---00101100000000-101001001010000-10110000--10110000-0---132--11000?000000012110---00-1300-1100011011131120------------0--0-0-010100000020000000011000000-0000000?0000000110-000000000-?020?0000000111010111000221112010101010000000001?????
+	Archaraeoncus_proscipiens        0-1133110100010000000000000001---000-------000100-1001000010000-10120011010-110000-150016-0-01000?0000011--0-0---00-1300-0000011010070000------------0--0-0-01000000001000000000---------?--0?0?0000000110-000000000-?021?0000200210010111000221012010101010000000001?????
+	Caucasopisthes_procurvatus       0-0132110000010000100010000001---000-------0000-0-1001000010000-10??0001000-110000-0---16-0-0100000000011--0-0---00-0300-010001101005000110000-00000-0--0-0-01000000000000000000---------0--0?0?00101000010000000000-?020?0000200??????1????????????11111010???????01?????
+	Dactylopisthes_locketi           0-1133110000000000000000000000---000-------0010-11000100?010001010??0000--0-110000-110010---1100010000010--0-0---00-0100-0000010--------0------------0--0-1101000000000000000000---------0--100?0010001000-000000000-?220?0000200121010110000121002010101010000000001?????
+	Dactylopisthes_mirabilis         0-1??3110100010000000000000000---000-------0010-11000100?010001010??0000--0-110000-110010---1100010000010--0-0---00-0100-0000010--------0------------0--0-1101000000000000000000---------0--100?0010000010-000000000-?100?0000200221010110000120112010101010000000001?????
+	ASP230072_Diastanillus_pecuarius           0-013?110000020000100001000000---00100--1000100-111001000010000-11110001000-110000-0---16-0-00000?0000000100-101000-1300-?100011010070000------------0--0-0-010001000000000000010-00000-0000000?00000000110000000110-?221?000020031101011100022101201111101000000000??????
+	Dicymbium_libidinosum            0-2133111100010000110101000001010000-------0000-111001101010011110120001010-1100010170015---1100010000000100-0---10-0300-0100011010070000------------0--0-0-0111000000000000000?--00100-001001100000010000-000000000-?010?0000200101010111000221013011111010000000001?????
+	ASP230058_Dicymbium_nigrum                 0-2133111000010000111000000000---000-------0000-0-0001101010011110110001010-110001117101C---1100000000000100-0---10-0300-0100011010070000------------0--0-0-0111000000000000000?--00100-001000101000010000-000000000-10000000020011101011100022101301111101000000001111110
+	ASP230055_Dicymbium_tibiale                0-2133111000010000111000000000---000-------0000-0-0001101010011110110001010-110001117101C---1100000000000100-0---10-0300-0100011010070000------------0--0-0-0111000000000000000?--00100-001000101000010000-000000000-00000000020010101011100022101301111101000000001111110
+	ASP230006_Diplocephalus_alpinus            101122111000010000110100000001---000-------010110-1001020010000-10110001000-110000-190012---1100000000010--0-100100-11010001001100011000110101100000-0--0-0-010100000000000000011010000-00000???00000000110000100110-?020?0000200111010111000221013011111010000000001?????
+	Diplocephalus_arnoi              0-2132111000010001110001000001---00110--0000000-111001000110001010120001000-11010101C0016-1-0100000000010--0-101000-13010001001100011000110110000000-0--0-0-010000101000000000010--0000-1000010?00000000010000000110-?021?0000200211010111000221012011111010000000001?????
+	Hemistajus_barbiger           000??311100000?00020000?000001---000-------0000-101001000000000-10130000--0-11000101B0011---100?0000000000-0-11-000-0300-00000110100A000110000-01110-0--0-0-010000100110000000011100000-0000000?0?1010002110000001?00?12??0000??01110??11?????????????????????????????????
+	Diplocephalus_caucasicus         0-2122111000010000100000000001---00110--0000000-101001000010001010130001000-110100-1B0016-0-0100000000010--0-101000-13010101001101006000110110100000-0--0-0-0101000011?0000000010--0000-1000010?0010001000-000000000-?120?0000200201010111000221012011111010000000001?????
+	Diplocephalus_connatus           0-1130110000010000100000000100101100-------0000-0-1001001010001110120000--0-1100011160014--11000000000010--0-100000-1100-0000010--------100000-0000110--110-010000000031000000011010000-0000000100000000111000101000-?221?0000200?01010111000221012011111010000000001?????
+	Savignia_producta                0-1130110000010000100000000100101000-------0000-0-1001001010001110120000--0-1100010160014--11100000000010--0-100000-1100-0000010--------100000-0000110--0-0-010000000031000000010?10000-0000000?0000000010-000100000-?221?0000200111010111000221012011111010000000001?????
+	Plaesiocraerus_latifrons          0-1121111000010010100001000100101000-------0000-111001000010001010130011110-1100010120014--01100000000000110-100000-1300-0000010--------100000-0000100--0-0-010000000000000000011010000-0000000110000000110000100110-02200000020011101011100022101301111101000000000111110
+	Plaesiocraerus_sphaginicola        ???1231???0001?0001?000?000001---0?110--0000?00-0-?00100000000111011??????0-1???0??1?0014--011000?0000?000-0-0---00-0100-?10001101107000?????????????????????????????????00000011010000-00000?1????0000001?00000000??????????????3110101100002?1011011111010000000001?????
+	Plaesiocraerus_ignobilis             0-0132110000010000100000000000---010-------0000-0-1001000010001010130001100-1100010120014--01000000000010--0-100000-0300-0000010--------0------------1010-0-010000000010000000011000000-000000010100010000-001000000-12201000020011101011100022101201111101000000000111110
+	Diplocephalus_crassilobus        101122111000010000110000000001---00110--00000010101001020000000-10110001000-110000-190012---1000000000010--0-100100-11010001001100011000110101010000-0--0-0-010100000000000000011010000-00000001000000001110001000110?222?0000200211010111000221013011111010000000001?????
+	ASP230003_Diplocephalus_cristatus          101122111000010000110100000001---000-------010110-1001020010000-10110001000-110000-190012---1100000000010--0-100100-11010001001100011000110101100000-0--0-0-010100000000000000011010000-0000011100000000111000100001110200000020021101011100022111301111101000000000111110
+	Mesogeocephalus_graecus            1-0134110000030000000010000001---010-------0000-0-1001001000000-10??0011010-1100?0-0----------0?0?0000?00120-0---00-0210-?100011010090001100001?0--110--0-0-010000000000000000011010000-00000?0?0010000021000000011???11000000?00111010111000221112011111010000000001?????
+	Diplocephalus_guidoi             001132111000010000100000000001---00000--0000000-10100100?1?0001010120001000-11000101D0014--011??000000010--0-101000-1300-0110010--------11011000000000--0-0-01000010?0?00000000111-0000-10000?010?00000000-100000000??021?00???0021101011?????????????????????????????????
+	ASP230007_Diplocephalus_helleri            0-0122111002010000100000010001---0010111000000120-1001000010001010000000--0-110000-0---130--110000000000010120---00-1000-0100011011120000------------0--0-0-010100000100000000011000000-0000000000000000010000000110-?020?0000200211010111000221012011111010000000001?????
+	Diplocephalus_hungaricus         ?????21??0000100001?0?0000000?---0?110--0000001????00?0?000000??10???0?11?0-110?0??190012---10??000000010--0-10?100-110??00?0011000110001101?1010000-0--0-0-010100???????0??????????????????????????000011100010001???????????????????????????????????????????????????????
+	Diplocephalus_komposchi          ??21321??00001000010010000000?---00110--0000000-0-?00?0????0000-10?????10?0-110?0??1E0004--0110?000000010--0-100100-0100-0100010--------1101?0000000-0--0-0-010100000000000000011010000-00000?1100000000111000100001??0???0000?002110??1??????????????????????????????????
+	Diplocephalus_longicarpus        ??213311100001000011010000010100000110--000000110-10010211?0001010130001000-11010101C0016-0-110?000000010--0-100100-0100-000001100011000110110000000-0--0-0-01000010?000000000010-10000-00000?0?0??00000110000000111??02??0000?002110101110002?1?1??1?????????????????????
+	Diplocephalus_lusiscus           0-1132111100010000100001000000---000-------0000-0-1001000010001010110000--0-110000-1B001?---11000000000000-0-11-000-130100010011010010000------------0--0-0-0100000000100000000110?0000-0000001?00001000210000000110-?020?0000?00111010111000221012011111010000000001?????
+	Hemistajus_marusiki           0-1133111000011000210001000001---000-------0000-101001000010000-10130000--0-11000101B0011---1001000000010--0-11-000-0300-00000110100B000110000-01110-0--0-0-010000000110000000011100000-0000001?00101000210000000110-?120?0000200111011111000221012011111010000000001?????
+	Savignia_mirabilis          100133111000010000100000000001---010-------0000-101001000010000-10120001100-1100010180011---00011000000000-0-11-00111311011000110100B000101000-00000-0--0-0-11000000011000000001110000110000001?00001000210000000110-?120?0000200111010111000221112011111010000000001?????
+	Diplocephalus_montanus           0-0133111000011000210001000001---000-------0000-101001000010000-10130000--0-110000-1B0011---1000000000010--0-1---00-0300-00000110100A000110000-01110-0--0-0-01000000011000000001100000100000001?00101000210000000110-?120?0000200011111111000220012011111010000000001?????
+	ASP230014_Diplocephalus_pavesii            0-1132111000010001110001000001---00110--0000000-101001000110001010130001000-11010101C0016-1-0100000000010--0-101000-13010001001100011000110110000000-0--0-0-010000101000000000010--0000-1000010100000000010000000110-?021?0000200211010111000221013011111010000000001?????
+	ASP230017_Diplocephalus_permixtus          101122111002010000010000001001---00110--0000000-101001000010000-10130001010-110000-0---16-0-01000?0000010--0-100000-03010111001101006000100100-00000-0--0-0-010000000000000000010-?0000-0000000100000000111000100000-?023?0000200?11010111000221012011111010000000001?????
+	Diplocephalus_dentatus           0-0132111001010000100001000001---00101?10000000-0-1001000010000-10000000--0-110000-0---18---100000000000010100---00-1000-0100000--------0------------0--0-0-010000000000000000010-00000-0000000000000000010000000110-?020?0000200211010110000221012011111010000000001?????
+	Diplocephalus_picinus            100123111000010000110001000001---000-------0000-0-1001000010001010000011010-110000-1A0018---1000000000011--0-0---00-0000-0100010--------0------------0--100-010100000000000000010-?00?0-0000000000000000010000000110-10200000020011101011100022101201111101000000000111110
+	Diplocephalus_subrostratus       100133111000010000110001000001---000-------0000-111001000010001010120001000-110000-18001A---10000000000000-0-1--000-0300-?000000--------0------------0--0-0-010000000000000000011100000-0010001?00001000210001000110-?020?0000200110010111000221013011111010000000001?????
+	Diplocephalus_procer             ??1?321???000100001---0?00000?---0?110--000000?????00?0???10001010???0?10?0-11010101E0011---11??000000010--0-100100-010??00000110?0??00?1101100?0000-0--??0-010000???0??000000010--0000-10?00?0?????000001000000011????????????0021101??1?????????????????????????????????
+	BSUIO1100_Diplocephalus_protuberans        0-1122111000010000100000000001---0010111000000100-1001001010001010000000--0-110000-1900132--100000000000010100---00-1000-0100011011120000------------0--0-0-010100000110000000011000000-00000???00000000010000000110-?020?0000200?1?????????????????11111010???????01?????
+	Diplocephalus_pseudocrassilobus  00?1221??0000100001?0000000000---0?110--0000010-11?00?0?0??0001010???0?10?0-1???00-1A0014--011??0?0000010--0-100100-110??010001100011000110101010000-0--0-0-010100000000000000011010000-00000?110000000001100000011????22?0000?001110??10?????????????????????????????????
+	Diplocephalus_rostratus          0-0123111000011000200001000001---000-------0000-101001000010000-10140001000-11000101B0011---1001000000010--0-1---00-0310-01000110100B000100000-01100-0--0-0-010000000110000000010-0000110000000?00101000210001000000-?020?0000200110011111000121013011111010000000001?????
+	Diplocephalus_transcacucasicus   ?????211?000010000100000000101001000----0000?00-???001021000001010???0????0-1???0??????11---00000?00000100-0-10?000-110???010011010060001101?0010000-0--0-0-01010000???0000000011000000-00?00?0????0000011000010011???????????????????????????????????????????????????????
+	Diplocephalus_turcicus           0-1132111002010000000000000001---01100--1000000-111001001010001010130001000-110000-190015---11000000000000-0-101000-1300-?00001101016000110000000000-0--0-0-010100000100000000010-10000-0000011?00000000110000000110-?021?0000200111010111000221012011111010000000001?????
+	ASP230029_Diplocephalus_uliginosus         0-1133111000011000200001000001---000-------0000-111001000010000-10130001000-110000-1B001?---1100000000000100-11-000-0300-11000110100A000100000-01000-0--0-0-010000000000000000011000000-00000?0?00000000010000000110-?020?0000?00110010111000221012011111010000000001?????
+	ASP230056_Dismodicus_bifrons               0-112-01001----------------000---000-------0000-0-00000-0000000-00001001010-011010-0---1D---0110000000000110-0---10-010100100000--------0------------0--0-0-01000000000001010000---------1--01000000000020-001010010-102000000200?2001011000021111301010101000000001211110
+	ASP230063_Dismodicus_elevatus              0-112-01001----------------000---00100--0000000-0-00000-0000000-00001001010-011010-0---1D---0110000000000110-0---10-010100100000--------0------------0--0-0-01000000000001010000---------1--01000000000020-001010010-?020?0000200120010010000210113010101010000000012?????
+	Entelecara_acuminata             101120110001040000110001000111211000-------0000-0-0001020010000-10110001010-110000-0---16-0-0000000000100120-0---00-110100101000--------0------------0--0-0-01000000000010000000---------1--010100000000011000000110-10200000020020001011100022101301111101000000001111110
+	ASP230009_Entelecara_erythropus            100120110000040100110001000111211000-------0000-0-0001020010000-00110001010-110000-0---16-0-0000000000100120-0---00-110100101000--------0------------0--0-0-01000000000010000000---------1--010100000000010000000110-10200000020020001011100022101301111101000000001111110
+	BSUIO497_Erigonella_hiemalis              0-0121111000020000110001000100101010-------0000-111001000010000-10130001000-1100010140014--01000010000000110-101000-1300-0010011000070000------------0--0-0-010000000000000000011000000-0000011101000000010000000110-12200000020011101011100022101201111101000000000111110
+	Erigonella_subelevata            0-1120110000020010110001000100101010-------1000-111001000010000-10130001000-1100010140014--01100010000000110-101000-1300-0010011010070000------------0--0-0-010000000000000000011000000-0000011101000000010000000110-?220?0000200111010111000221012011111010000000001?????
+	Glyphesis_cottonae               0-0231111000030000100000000101222000-------0000-0-1001000011000-101200010?0-110000-0---1B---0000000000011--0-0---00-0300-0000011010190000------------1100-0-010100000000000000010-?0000-00100001???0010000-001000110-?02????0?20011101011100022????011111010000000001?????
+	Glyphesis_nemoralis              0-0231111000140000100000000101211000-------1000-0-1001000011010-101200010?0-110000-0---1B---0100010000011--0-0---00-0300-0000011000080000------------1110-0-010100000000000000010--0010-0001001?0000010000-001000100-?021?0010200211110111000220011010101010000000001?????
+	BSUIO508_Glyphesis_servulus               0-0231111000140000100000100101211000-------1000-0-1001000011010-10120001000-110001013001B---0100010000011--0-0---00-0300-0000011010090000------------1100-0-010100000000000000010--0010-000100110000010000-001000100-10210001020021101011100022001101111101000000000111110
+	BSUIO509_Glyphesis_taoplesius             0-023111100014000010000110010121100100--0011000-0-1001000011010-101200010?0-110001013001B---0100010000011--0-0---00-0300-0000011010090000------------1100-0-010100000000000000010--0010-0001001?0000010000-001000110-?021?0000200???????????????????11111010???????01?????
+	BSUIO520_Hilaira_excisa                   10?12300--0----------------000---0-100--1000000-110001000010001000131000--0-00--00-0---16-0-0110000000111--0-0---00-0?00-0100011011140000------------0--0-0-01000000000000000000---------0--00011010000000-100000000-01030100010030001011100022111301111111110000001111110
+	L4032_Janetschekia_monodon             100132110000010000100000000001---010-------0000-1100010000?0000-10???000--0-110000-0---16-0-000??01000011--0-0---00-0100-0100010--------0------------0--100-01000000000000000000---------0--01010000000000-010000000-?020?0000?00201010111000221012011111010000000001?????
+	Linyphia_triangularis_SRR12432497            10011-01000----------------001---0-0-------0000-0-1000--0000000-00151101000-00--00-100007---1100000011000110-0---00-000100110000--------0------------0--0-0-00-----00----0100010---------0--00101010000000-000000000-011301100?0030100010111143111311111111111111110000001
+	Paraglyphesis_polaris            0-1231111000030000100000010101211000-------1000-0-1001000011010-10120001000-110000-0---1B---1000010000011--0-0---00-0300-0000011000080000------------1110-0-010100000000000000010--0010-0000000?0000000000-000000000-?021?0010200111110111000221011010101010000000001?????
+	Saloca_diceros                   10013310--00000000000001000001---000-------0010-111011000010000-10120001000-10--00-0---19---1101001000000110-0---10-1300-1100011110000000------------0--0-0-01000100000000000000---------1--00011001010000-000000110-11200000020021101011100022101101111101000000000111110
+	Saloca_gorapaniensis             0-012310--00010000000001000001---000-------0000-0-00000-0010000-00000001000-00--00-0---1D---0110000000000110-0---10-1300-0100000--------0------------0--0-0-01101000000001000000---------1--00010010000000-000000010-?120?0000200101010110000220011010101010000000001?????
+	Saloca_khumbuensis               0-012310--00000000000000000001---000-------0000-0-00000-0010000-00000001000-00--00-0---1D---0110000000000110-0---10-1300-0100000--------0------------0--0-0-01101000000001000000---------1--00010010000000-000000010-?120?0000200201010110000220011010101010000000001?????
+	Saloca_kulczynskii               10013310--00000000000001000001---000-------0010-111011000010000-10120001000-10--00-0---19---1101001000000110-0---10-1300-1100011110000000------------0--0-0-01000100000000000000---------1--00011001010000-000000110-?120?0000200211010111000221011011111010000000001?????
+	ASP230049_Savignia_birostra                101133111000010000100000000000---000-------0000-101001000010000-10110001000-110001018011A---11011000000000-0-11-00100311010000110100B000101000-00000-0--0-0-110000000111000000011101000-00000001000000001100001010011?120?0000200100010111000221012000000000000000001?????
+	ASP230005_Savignia_frontata                100133111000010000100000000001---000-------0000-101001000010001010110001000-110001018001A---11011000000000-0-11-00111311011000110100B000101000-00000-0--0-0-110000000111000000011101000-000000?10010000010-000100000-11200000020011111011100022101201111101000000000111110
+	Savignia_harmsi                  0-1232111100010000000000000001---00100--1000000-111001010010000-10120001000-11000100---16-1-00000?00000001?0-100000-100100000011010060000------------0--0-11010000000010000000011000000-0000001?0000000010-000100000-?020?0000200101010111000221012011111010000000001?????
+	Savignia_saitoi                  10013311?000010000100000000000---000-------0000-101001000010001010000001000-110001018011A---11011000000000-0-11-00100311010000110100B000101000-00000-0--0-0-110000000111000000011101000-00000001??0000001100001000011?120?0000200101010111000221012011111010000000001?????
+	Savignia_zero                    101133111000010000100000000000---000-------0000-101001000010001010110001000-110001018011A---11011000000000-0-11-00100311010000110100B000101000-00000-0--0-0-110000000111000000011101000-00000001100000001100001010011?120?0000200100010111000221012011111010000000001?????
+	Tenuiphantes_tenuis_DRR297458              11012-00--0----------------000---0-0-------0000-0-00010200001-----121000--0-00--0101A0008---1100000111011--0-0---00-0300-0100100--------0------------0--0-0-00-----00----0001100---------0--00101000000000-000000000-010000000?0022000001111122111311111111111010000000001
+
+;
+
+END;
+BEGIN ASSUMPTIONS;
+	TYPESET * UNTITLED   =  unord:  1- 266;
+
+END;
+
+BEGIN MESQUITECHARMODELS;
+	ProbModelSet * UNTITLED   =  'Mk1 (est.)':  1- 266;
+END;
+
+BEGIN TREES;
+	Title 'Trees from "MIX_MATRIX_DATING3.treefile"';
+	ID 019b46478d3f3;
+	LINK Taxa = Taxa;
+	TRANSLATE
+[0] 		n0 Alioranus_chiardolae,
+[1] 		n1 Alioranus_pastoralis,
+[2] 		n2 Alioranus_pauper,
+[3] 		n3 ASP230031_Araeoncus_anguineus,
+[4] 		n4 Araeoncus_caucasicus,
+[5] 		n5 ASP230032_Araeoncus_crassiceps,
+[6] 		n6 Araeoncus_galeriformis,
+[7] 		n7 BSUIO489_Araeoncus_humilis,
+[8] 		n8 Araeoncus_vaporariorum,
+[9] 		n9 ASP230054_Araeoncus_victorianyanzae,
+[10] 		n10 Archaraeoncus_proscipiens,
+[11] 		n11 Caucasopisthes_procurvatus,
+[12] 		n12 Dactylopisthes_locketi,
+[13] 		n13 Dactylopisthes_mirabilis,
+[14] 		n14 ASP230072_Diastanillus_pecuarius,
+[15] 		n15 Dicymbium_libidinosum,
+[16] 		n16 ASP230058_Dicymbium_nigrum,
+[17] 		n17 ASP230055_Dicymbium_tibiale,
+[18] 		n18 ASP230006_Diplocephalus_alpinus,
+[19] 		n19 Diplocephalus_arnoi,
+[20] 		n20 Hemistajus_barbiger,
+[21] 		n21 Diplocephalus_caucasicus,
+[22] 		n22 Diplocephalus_connatus,
+[23] 		n23 Savignia_producta,
+[24] 		n24 Plaesiocraerus_latifrons,
+[25] 		n25 Plaesiocraerus_sphaginicola,
+[26] 		n26 Plaesiocraerus_ignobilis,
+[27] 		n27 Diplocephalus_crassilobus,
+[28] 		n28 ASP230003_Diplocephalus_cristatus,
+[29] 		n29 Mesogeocephalus_graecus,
+[30] 		n30 Diplocephalus_guidoi,
+[31] 		n31 ASP230007_Diplocephalus_helleri,
+[32] 		n32 Diplocephalus_hungaricus,
+[33] 		n33 Diplocephalus_komposchi,
+[34] 		n34 Diplocephalus_longicarpus,
+[35] 		n35 Diplocephalus_lusiscus,
+[36] 		n36 Hemistajus_marusiki,
+[37] 		n37 Savignia_mirabilis,
+[38] 		n38 Diplocephalus_montanus,
+[39] 		n39 ASP230014_Diplocephalus_pavesii,
+[40] 		n40 ASP230017_Diplocephalus_permixtus,
+[41] 		n41 Diplocephalus_dentatus,
+[42] 		n42 Diplocephalus_picinus,
+[43] 		n43 Diplocephalus_subrostratus,
+[44] 		n44 Diplocephalus_procer,
+[45] 		n45 BSUIO1100_Diplocephalus_protuberans,
+[46] 		n46 Diplocephalus_pseudocrassilobus,
+[47] 		n47 Diplocephalus_rostratus,
+[48] 		n48 Diplocephalus_transcacucasicus,
+[49] 		n49 Diplocephalus_turcicus,
+[50] 		n50 ASP230029_Diplocephalus_uliginosus,
+[51] 		n51 ASP230056_Dismodicus_bifrons,
+[52] 		n52 ASP230063_Dismodicus_elevatus,
+[53] 		n53 Entelecara_acuminata,
+[54] 		n54 ASP230009_Entelecara_erythropus,
+[55] 		n55 BSUIO497_Erigonella_hiemalis,
+[56] 		n56 Erigonella_subelevata,
+[57] 		n57 Glyphesis_cottonae,
+[58] 		n58 Glyphesis_nemoralis,
+[59] 		n59 BSUIO508_Glyphesis_servulus,
+[60] 		n60 BSUIO509_Glyphesis_taoplesius,
+[61] 		n61 BSUIO520_Hilaira_excisa,
+[62] 		n62 L4032_Janetschekia_monodon,
+[63] 		n63 Linyphia_triangularis_SRR12432497,
+[64] 		n64 Paraglyphesis_polaris,
+[65] 		n65 Saloca_diceros,
+[66] 		n66 Saloca_gorapaniensis,
+[67] 		n67 Saloca_khumbuensis,
+[68] 		n68 Saloca_kulczynskii,
+[69] 		n69 ASP230049_Savignia_birostra,
+[70] 		n70 ASP230005_Savignia_frontata,
+[71] 		n71 Savignia_harmsi,
+[72] 		n72 Savignia_saitoi,
+[73] 		n73 Savignia_zero,
+[74] 		n74 Tenuiphantes_tenuis_DRR297458;
+	TREE 'tree 1+' = (n63:0.333362,((((((((n51:0.018770000000000002,n52:0.01278):0.034018,(n66:0.004445,n67:0.004992):0.03962):0.033059,(n12:0.014665,n13:0.018479):0.050645):0.022609999999999998,n10:0.037242):0.010367,(((((((((((((((((n39:0.001892,n19:0.004968):0.017376,n30:0.019187):0.010043,n21:0.039924):0.00462,n48:0.041768):0.004011,n35:0.044804):0.003176,n49:0.037747):0.005084,(((((n28:0.023811,(n18:0.005162,(n27:0.000003,n32:0.00406):0.00376):0.00612):0.004623,n33:0.032184):0.003793,(n44:0.005934,n34:0.014574):0.031271):0.004243,n46:0.033249):0.007467,(n31:0.010864,n45:0.014074):0.022789):0.016366):0.004197,((((((n3:0.010139,n8:0.034505):0.013559,n5:0.019311):0.012254,(n9:0.042491,n4:0.006091):0.01944):0.006765,n7:0.061994):0.003219,n6:0.026168):0.010192,(n40:0.049192,n71:0.043772):0.01185):0.004637):0.002365,(((n24:0.023272,(n23:0.00289,n22:0.017023):0.03784):0.025593,n25:0.058923):0.002512,n26:0.048511):0.003258):0.002132,((((n55:0.006049,n56:0.010649):0.044869,n50:0.028509):0.006389,((n17:0.010914,n16:0.014109):0.007735,n15:0.020659):0.017307):0.006937,((((n36:0.001536,n38:0.020321):0.004472,n20:0.014147):0.010204,n47:0.022888):0.018809,((n70:0.026619,n37:0.032629):0.003857,((n69:0.011051,n73:0.002346):0.004716,n72:0.002551):0.012822):0.007969):0.00724):0.004092):0.006244,((n42:0.026768,n43:0.020553):0.01901,n41:0.047996):0.017503):0.004372,n14:0.046719):0.000117,n29:0.101999):0.003131,(((n60:0.014572,n59:0.012715):0.005639,(n64:0.036924,n58:0.000003):0.015463):0.021611,n57:0.015952):0.032764):0.001974,((n54:0.004827,n53:0.008349):0.063507,(n65:0.000003,n68:0.000003):0.072091):0.010594):0.003028,n62:0.122667):0.005257,n11:0.017893):0.019736):0.023475,(n2:0.02015,n1:0.023766):0.017598):0.020882,n0:0.027848):0.033920000000000006,n61:0.119067):0.263847,n74:0.271591);
+
+END;
+
+
+BEGIN NOTES;
+
+	TEXT   TAXON = 35 CHARACTER = 230 TEXT = 0;
+
+END;
+
+Begin MESQUITE;
+		MESQUITESCRIPTVERSION 2;
+		TITLE AUTO;
+		tell ProjectCoordinator;
+		timeSaved 1794160666501;
+		getEmployee #mesquite.minimal.ManageTaxa.ManageTaxa;
+		tell It;
+			setID 0 6900006013175268723;
+			tell It;
+				setDefaultOrder  4 6 5 41 36 39 38 35 40 37 18 17 21 22 42 29 30 31 61 47 51 45 67 66 64 49 65 59 60 50 48 34 54 57 53 70 73 96 72 46 58 32 28 74 52 33 55 71 56 43 69 14 15 7 8 63 62 23 25 26 27 3 16 0 24 19 10 11 20 99 97 44 98 100 2;
+				attachments ;
+			endTell;
+		endTell;
+		getEmployee #mesquite.charMatrices.ManageCharacters.ManageCharacters;
+		tell It;
+			setID 0 4156532932829400069;
+			mqVersion 370;
+			checksumv 0 3 3515152330 null  getNumChars 266 numChars 266 getNumTaxa 75 numTaxa 75   short false   bits 32767   states 32767   sumSquaresStatesOnly 1.060645484E9 sumSquares 1.060645484E9 longCompressibleToShort false usingShortMatrix false   NumFiles 1 NumMatrices 1;
+			mqVersion;
+		endTell;
+		getWindow;
+		tell It;
+			suppress;
+			setResourcesState false false 129;
+			setPopoutState 300;
+			setExplanationSize 0;
+			setAnnotationSize 0;
+			setFontIncAnnot 0;
+			setFontIncExp 0;
+			setSize 1440 591;
+			setLocation 0 25;
+			setFont SanSerif;
+			setFontSize 10;
+			getToolPalette;
+			tell It;
+			endTell;
+			desuppress;
+		endTell;
+		getEmployee  #mesquite.trees.BasicTreeWindowCoord.BasicTreeWindowCoord;
+		tell It;
+			makeTreeWindow #6900006013175268723  #mesquite.trees.BasicTreeWindowMaker.BasicTreeWindowMaker;
+			tell It;
+				suppressEPCResponse;
+				setTreeSource  #mesquite.trees.StoredTrees.StoredTrees;
+				tell It;
+					setTreeBlock 1;
+					setTreeBlockID 019b46478d3f3;
+					toggleUseWeights off;
+				endTell;
+				setAssignedID 1070.1766410656057.8581129433641153267;
+				getTreeWindow;
+				tell It;
+					setExplanationSize 30;
+					setAnnotationSize 20;
+					setFontIncAnnot 0;
+					setFontIncExp 0;
+					setSize 1311 519;
+					setLocation 0 25;
+					setFont SanSerif;
+					setFontSize 10;
+					getToolPalette;
+					tell It;
+						setTool mesquite.trees.BasicTreeWindowMaker.BasicTreeWindow.arrow;
+					endTell;
+					getTreeDrawCoordinator #mesquite.trees.BasicTreeDrawCoordinator.BasicTreeDrawCoordinator;
+				tell It;
+					suppress;
+					setTreeDrawer  #mesquite.trees.SquareLineTree.SquareLineTree;
+					tell It;
+						setNodeLocs #mesquite.trees.NodeLocsStandard.NodeLocsStandard;
+						tell It;
+							branchLengthsToggle off;
+							toggleScale on;
+							toggleBroadScale off;
+							toggleCenter on;
+							toggleEven on;
+							setFixedTaxonDistance 0;
+						endTell;
+						setEdgeWidth 4;
+						showEdgeLines on;
+						orientRight;
+					endTell;
+					setBackground White;
+					setBranchColor Black;
+					showNodeNumbers off;
+					showBranchColors on;
+					labelBranchLengths off;
+					centerBrLenLabels on;
+					showBrLensUnspecified on;
+					showBrLenLabelsOnTerminals on;
+					setBrLenLabelColor 0 0 255;
+					setNumBrLenDecimals 6;
+					setSelectedTaxonHighlightMode 1;
+					desuppress;
+					getEmployee #mesquite.trees.BasicDrawTaxonNames.BasicDrawTaxonNames;
+					tell It;
+						setColor Black;
+						setTaxonNameStyler  #mesquite.trees.NoColorForTaxon.NoColorForTaxon;
+						toggleShadePartition off;
+						toggleShowFootnotes on;
+						toggleNodeLabels on;
+						toggleCenterNodeNames off;
+						toggleShowNames on;
+						namesAngle ?;
+					endTell;
+				endTell;
+					setTreeNumber 1;
+					setTree '(64:0.166681,(75:0.271591,(62:0.119067,(1:0.027848,((3:0.02015,2:0.023766):0.017598,((11:0.037242,((13:0.014665,14:0.018479):0.050645,((67:0.004445,68:0.004992):0.03962,(53:0.01278,52:0.018770000000000002):0.034018):0.033059):0.022609999999999998):0.010367,(12:0.017893,(63:0.122667,(((66:0.000003,69:0.000003):0.072091,(54:0.008349,55:0.004827):0.063507):0.010594,((58:0.015952,((65:0.036924,59:0.000003):0.015463,(60:0.012715,61:0.014572):0.005639):0.021611):0.032764,(30:0.101999,(15:0.046719,((42:0.047996,(43:0.026768,44:0.020553):0.01901):0.017503,((((16:0.020659,(17:0.014109,18:0.010914):0.007735):0.017307,(51:0.028509,(57:0.010649,56:0.006049):0.044869):0.006389):0.006937,((48:0.022888,(21:0.014147,(37:0.001536,39:0.020321):0.004472):0.010204):0.018809,((38:0.032629,71:0.026619):0.003857,(73:0.002551,(70:0.011051,74:0.002346):0.004716):0.012822):0.007969):0.00724):0.004092,((27:0.048511,(26:0.058923,(25:0.023272,(24:0.00289,23:0.017023):0.03784):0.025593):0.002512):0.003258,(((72:0.043772,41:0.049192):0.01185,(7:0.026168,(8:0.061994,((5:0.006091,10:0.042491):0.01944,(6:0.019311,(9:0.034505,4:0.010139):0.013559):0.012254):0.006765):0.003219):0.010192):0.004637,((50:0.037747,(36:0.044804,(49:0.041768,(22:0.039924,(31:0.019187,(40:0.001892,20:0.004968):0.017376):0.010043):0.00462):0.004011):0.003176):0.005084,((32:0.010864,46:0.014074):0.022789,(47:0.033249,((45:0.005934,35:0.014574):0.031271,(34:0.032184,(29:0.023811,(19:0.005162,(33:0.00406,28:0.000003):0.00376):0.00612):0.004623):0.003793):0.004243):0.007467):0.016366):0.004197):0.002365):0.002132):0.006244):0.004372):0.000117):0.003131):0.001974):0.003028):0.005257):0.019736):0.023475):0.020882):0.033920000000000006):0.263847):0.166681);';
+					setDrawingSizeMode 0;
+					toggleLegendFloat on;
+					scale 0;
+					toggleTextOnTree off;
+					togglePrintName off;
+					showWindow;
+					newAssistant  #mesquite.ancstates.TraceCharacterHistory.TraceCharacterHistory;
+				tell It;
+					suspend ;
+					setDisplayMode  #mesquite.ancstates.ShadeStatesOnTree.ShadeStatesOnTree;
+					tell It;
+						toggleLabels off;
+						togglePredictions off;
+						toggleGray off;
+					endTell;
+					setHistorySource  #mesquite.ancstates.RecAncestralStates.RecAncestralStates;
+					tell It;
+						getCharacterSource  #mesquite.charMatrices.CharSrcCoordObed.CharSrcCoordObed;
+						tell It;
+							setCharacterSource #mesquite.charMatrices.StoredCharacters.StoredCharacters;
+							tell It;
+								setDataSet #4156532932829400069;
+							endTell;
+						endTell;
+						setMethod  #mesquite.parsimony.ParsAncestralStates.ParsAncestralStates;
+						tell It;
+							setModelSource  #mesquite.parsimony.CurrentParsModels.CurrentParsModels;
+							toggleMPRsMode off;
+						endTell;
+						toggleShowSelectedOnly off;
+					endTell;
+					setCharacter 89;
+					setMapping 1;
+					toggleShowLegend on;
+					setColorMode 0;
+					toggleWeights on;
+					setInitialOffsetX 12;
+					setInitialOffsetY 374;
+					setLegendWidth 249;
+					setLegendHeight 129;
+					resume ;
+				endTell;
+				endTell;
+				desuppressEPCResponse;
+				getEmployee #mesquite.trees.ColorBranches.ColorBranches;
+				tell It;
+					setColor Red;
+					removeColor off;
+				endTell;
+				getEmployee #mesquite.ornamental.BranchNotes.BranchNotes;
+				tell It;
+					setAlwaysOn off;
+				endTell;
+				getEmployee #mesquite.ornamental.ColorTreeByPartition.ColorTreeByPartition;
+				tell It;
+					colorByPartition off;
+				endTell;
+				getEmployee #mesquite.ornamental.DrawTreeAssocDoubles.DrawTreeAssocDoubles;
+				tell It;
+					setOn on;
+					toggleShow consensusFrequency;
+					toggleShow posteriorProbability;
+					toggleShow bootstrapFrequency;
+					toggleShow consensusFrequency;
+					toggleShow posteriorProbability;
+					toggleShow bootstrapFrequency;
+					setDigits 4;
+					setThreshold ?;
+					writeAsPercentage off;
+					toggleCentred off;
+					toggleHorizontal on;
+					toggleWhiteEdges on;
+					toggleShowOnTerminals on;
+					setFontSize 10;
+					setOffset 0  0;
+				endTell;
+				getEmployee #mesquite.ornamental.DrawTreeAssocStrings.DrawTreeAssocStrings;
+				tell It;
+					setOn on;
+					toggleCentred on;
+					toggleHorizontal on;
+					setFontSize 10;
+					setOffset 0  0;
+					toggleShowOnTerminals on;
+				endTell;
+				getEmployee #mesquite.trees.TreeInfoValues.TreeInfoValues;
+				tell It;
+					panelOpen false;
+				endTell;
+			endTell;
+		endTell;
+		getEmployee  #mesquite.charMatrices.BasicDataWindowCoord.BasicDataWindowCoord;
+		tell It;
+			showDataWindow #4156532932829400069 #mesquite.charMatrices.BasicDataWindowMaker.BasicDataWindowMaker;
+			tell It;
+				getWindow;
+				tell It;
+					getTable;
+					tell It;
+						rowNamesWidth 174;
+					endTell;
+					setExplanationSize 30;
+					setAnnotationSize 20;
+					setFontIncAnnot 0;
+					setFontIncExp 0;
+					setSize 1311 519;
+					setLocation 0 25;
+					setFont SanSerif;
+					setFontSize 10;
+					getToolPalette;
+					tell It;
+						setTool mesquite.charMatrices.BasicDataWindowMaker.BasicDataWindow.arrow;
+					endTell;
+					setActive;
+					setTool mesquite.charMatrices.BasicDataWindowMaker.BasicDataWindow.arrow;
+					colorCells  #mesquite.charMatrices.NoColor.NoColor;
+					colorRowNames  #mesquite.charMatrices.TaxonGroupColor.TaxonGroupColor;
+					colorColumnNames  #mesquite.charMatrices.CharGroupColor.CharGroupColor;
+					colorText  #mesquite.charMatrices.NoColor.NoColor;
+					setBackground White;
+					toggleShowNames on;
+					toggleShowTaxonNames on;
+					toggleTight off;
+					toggleThinRows off;
+					toggleShowChanges on;
+					toggleSeparateLines off;
+					toggleShowStates on;
+					toggleReduceCellBorders off;
+					toggleAutoWCharNames on;
+					toggleAutoTaxonNames off;
+					toggleShowDefaultCharNames off;
+					toggleConstrainCW on;
+					toggleBirdsEye off;
+					toggleColorOnlyTaxonNames off;
+					toggleShowPaleGrid off;
+					toggleShowPaleCellColors off;
+					toggleShowPaleExcluded off;
+					togglePaleInapplicable on;
+					togglePaleMissing off;
+					toggleShowBoldCellText off;
+					toggleAllowAutosize on;
+					toggleColorsPanel off;
+					toggleDiagonal on;
+					setDiagonalHeight 126;
+					toggleLinkedScrolling on;
+					toggleScrollLinkedTables off;
+				endTell;
+				showWindow;
+				getWindow;
+				tell It;
+					forceAutosize;
+				endTell;
+				getEmployee #mesquite.charMatrices.AlterData.AlterData;
+				tell It;
+					toggleBySubmenus off;
+				endTell;
+				getEmployee #mesquite.charMatrices.ColorByState.ColorByState;
+				tell It;
+					setStateLimit 9;
+					toggleUniformMaximum on;
+				endTell;
+				getEmployee #mesquite.charMatrices.ColorCells.ColorCells;
+				tell It;
+					setColor Red;
+					removeColor off;
+				endTell;
+				getEmployee #mesquite.categ.StateNamesEditor.StateNamesEditor;
+				tell It;
+					makeWindow;
+					tell It;
+						setExplanationSize 30;
+						setAnnotationSize 20;
+						setFontIncAnnot 0;
+						setFontIncExp 0;
+						setSize 1311 519;
+						setLocation 0 25;
+						setFont SanSerif;
+						setFontSize 10;
+						getToolPalette;
+						tell It;
+							setTool mesquite.categ.StateNamesEditor.StateNamesWindow.arrow;
+						endTell;
+						rowsAreCharacters on;
+						toggleConstrainChar on;
+						toggleConstrainCharNum 3;
+						togglePanel off;
+						toggleSummaryPanel off;
+					endTell;
+					showWindow;
+				endTell;
+				getEmployee #mesquite.categ.StateNamesStrip.StateNamesStrip;
+				tell It;
+					showStrip off;
+				endTell;
+				getEmployee #mesquite.charMatrices.AnnotPanel.AnnotPanel;
+				tell It;
+					togglePanel off;
+				endTell;
+				getEmployee #mesquite.charMatrices.CharReferenceStrip.CharReferenceStrip;
+				tell It;
+					showStrip off;
+				endTell;
+				getEmployee #mesquite.charMatrices.QuickKeySelector.QuickKeySelector;
+				tell It;
+					autotabOff;
+				endTell;
+				getEmployee #mesquite.charMatrices.SelSummaryStrip.SelSummaryStrip;
+				tell It;
+					showStrip off;
+				endTell;
+				getEmployee #mesquite.categ.SmallStateNamesEditor.SmallStateNamesEditor;
+				tell It;
+					panelOpen true;
+				endTell;
+			endTell;
+		endTell;
+		endTell;
+end;
+
+
