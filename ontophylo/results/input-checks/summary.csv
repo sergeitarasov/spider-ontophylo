@@ -1,0 +1,3 @@
+"dataset","taxa","characters","exact_tree_matches","original_ultrametric_default","prepared_ultrametric_default","max_terminal_extension","no_scored_states","one_observed_state","variable","variable_no_gap"
+"silva_moreira",28,256,28,TRUE,TRUE,0,4,44,208,154
+"savimatrix",40,266,40,FALSE,TRUE,2.0000000233722e-06,1,17,248,146

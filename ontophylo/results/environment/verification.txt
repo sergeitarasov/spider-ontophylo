@@ -1,0 +1,19 @@
+Verified 1 December 2026
+
+Remote sergeitarasov/ontophylo devel head: d1e6e05108cc243f0b8d317edc2fc2328fcde9f9.
+The clean local source checkout matches that commit. Installation and loading
+from this project's .Rlibrary succeeded; the four required API exports exist.
+An ER fit and three stochastic maps passed on a synthetic four-tip tree.
+The two real-data pilot selections passed preflight; the biological pilot and
+full analysis have not been run.
+
+Preparation and plotting succeeded after all three old audit directories and
+all old reports were removed. Prepared matrices are cell-for-cell identical
+to the accepted audit, in tree-tip order. All five raw input hashes are unchanged.
+Both prepared trees pass default ultrametricity; only Savimatrix terminal edges
+were extended, by at most 0.000002 source units. Original trees are retained.
+Character groups cover every column. Pending group decisions remain pending.
+README local links resolve. R scripts parse. git diff --check passed.
+Preparation also passed when invoked from the enclosing repository root.
+Both regenerated PDF trees were rendered and visually checked: labels, coverage
+bars and legends are legible, with no clipping or overlap.

@@ -1,0 +1,4 @@
+Repository: https://github.com/sergeitarasov/ontophylo.git
+Branch: devel
+Commit: d1e6e05108cc243f0b8d317edc2fc2328fcde9f9
+Remote branch verified: 2026-12-01

@@ -1,0 +1,11 @@
+.DS_Store
+.Rproj.user/
+.Rhistory
+.RData
+~$*
+.Rlibrary/
+
+# Regenerate prepared binary objects and model checkpoints locally.
+data/processed/*.rds
+results/pilot/
+
