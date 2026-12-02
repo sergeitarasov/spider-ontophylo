@@ -1,0 +1,3 @@
+"group","density","minimum_finite","maximum_finite","values","nonfinite_count","negative_count","finite_positive_mass","finite_negative_mass","negative_to_positive_mass"
+"prosoma","kernel",17.3054909447593,68.1069478020266,33335,0,0,26676.2000741718,0,0
+"prosoma","loess",17.4298609181768,68.2070495744742,33335,0,0,26675.6181399108,0,0

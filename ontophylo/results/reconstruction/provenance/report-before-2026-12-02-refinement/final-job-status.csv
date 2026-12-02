@@ -1,0 +1,24 @@
+job_id,dataset,stage,final_states
+3620211,all,setup,COMPLETED: 1
+3620220,savimatrix,four_character_pilot,CANCELLED by 10009688: 1; COMPLETED: 3
+3620389,savimatrix,244_character_fits,COMPLETED: 16
+3620466,savimatrix,fit_qc,COMPLETED: 1
+3620613,savimatrix,235_character_mapping,COMPLETED: 16
+3620631,savimatrix,maps_qc_and_summaries,COMPLETED: 1
+3620665,savimatrix,continuous_pnhpp,FAILED: 1
+3621173,silva_moreira,208_character_fits,COMPLETED: 16
+3621174,savimatrix,map_duration_diagnostic,FAILED: 1
+3621291,silva_moreira,fit_qc,COMPLETED: 1
+3621471,silva_moreira,200_character_mapping,COMPLETED: 16
+3621472,silva_moreira,maps_qc_and_summaries,COMPLETED: 1
+3621536,savimatrix,continuous_pnhpp_stable_terminal,FAILED: 1
+3621715,savimatrix,continuous_pnhpp_Q_guard,FAILED: 1
+3621716,silva_moreira,continuous_pnhpp_Q_guard,FAILED: 1
+3621727,both,fixed_five_restart_validation,COMPLETED: 9
+3621738,both,fixed_five_restart_collection,COMPLETED: 1
+3621779,both,validation_selected_rate_comparison,COMPLETED: 1
+3622079,savimatrix,continuous_pnhpp_kernel_only,COMPLETED: 1
+3622080,silva_moreira,continuous_pnhpp_kernel_only,COMPLETED: 1
+3622082,savimatrix,kernel_plot_export,COMPLETED: 1
+3622083,silva_moreira,kernel_plot_export,COMPLETED: 1
+3622087,savimatrix,original_pnhpp_partial_export,COMPLETED: 1

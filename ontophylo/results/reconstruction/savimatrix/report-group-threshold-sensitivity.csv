@@ -1,0 +1,7 @@
+"metric","scenario","present_mean","present_difference_from_primary","maximum_absolute_mean_difference","changed_map_trajectories","maps"
+"Neff_plus","primary",1.0223641710517,0,0,0,1000
+"Neff_plus","strict",0.896078638858017,-0.126285532193688,0.126285532193688,185,1000
+"Neff_plus","reassigned",0.957332763917619,-0.0650314071340861,0.257374732271943,706,1000
+"Pc","primary",0.0584041666666667,0,0,0,1000
+"Pc","strict",0.0415541666666667,-0.01685,0.01685,225,1000
+"Pc","reassigned",0.0439333333333333,-0.0144708333333333,0.02625,708,1000

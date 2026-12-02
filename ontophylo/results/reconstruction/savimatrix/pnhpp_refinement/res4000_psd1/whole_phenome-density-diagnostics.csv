@@ -1,0 +1,3 @@
+"group","density","minimum_finite","maximum_finite","values","nonfinite_count","negative_count","finite_positive_mass","finite_negative_mass","negative_to_positive_mass"
+"whole_phenome","kernel",184.885614234404,513.533886528654,33335,0,0,200285.722180257,0,0
+"whole_phenome","loess",185.134611852148,513.492904956937,33335,0,0,200284.090119604,0,0

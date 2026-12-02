@@ -1,0 +1,63 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>Spider independent-character reconstructions</title>
+<style>body{font:16px/1.5 Arial,sans-serif;max-width:1180px;margin:40px auto;padding:0 24px;color:#222}h1,h2{line-height:1.2}table{border-collapse:collapse;font-size:14px;display:block;overflow:auto;margin:20px 0}th,td{border-bottom:1px solid #ddd;padding:8px 10px;text-align:left}th{background:#edf3f7}a{color:#17547d}.note{border-left:4px solid #648ca6;padding:10px 18px;background:#f3f7f9}img{max-width:100%;height:auto}</style></head><body>
+<h1>Spider independent-character reconstructions</h1>
+<p>Both matrices were analysed on Roihu with the OntoPhylo devel build d1e6e05. Every variable character was fitted independently: ER, SYM and ARD models, FitzJohn root treatment, AICc selection, and 1,000 conditional stochastic maps per mapped character. Inapplicable scores were treated as unknown. Raw inputs were preserved.</p>
+<ul>
+<li><a href="savimatrix/report.html">Savimatrix full report</a> · <a href="savimatrix/figures/branch-rate-trees.pdf">All character-group and whole-phenome trees</a></li>
+<li><a href="savimatrix/figures/pnhpp-trees-and-profiles-partial.pdf">Savimatrix original LOESS reconstruction: successful units only, explicitly partial</a></li>
+<li><a href="silva_moreira/report.html">Silva-Moreira full report</a> · <a href="silva_moreira/figures/branch-rate-trees.pdf">All character-group and whole-phenome trees</a></li>
+<li><a href="savimatrix_group_sensitivity/report.html">Savimatrix group-reassignment sensitivity</a></li></ul>
+<h2>Data retained after the paper’s two rate filters</h2>
+<table><thead><tr><th>dataset</th><th>taxa</th><th>original_characters</th><th>variable_characters</th><th>Q_excluded</th><th>mapped_characters</th><th>retained_characters</th><th>character_groups</th><th>significant_region_pairs</th></tr></thead><tbody>
+<tr><td>Savimatrix</td><td>40</td><td>266</td><td>248</td><td>13</td><td>235</td><td>231</td><td>6</td><td>4</td></tr>
+<tr><td>Silva-Moreira</td><td>28</td><td>256</td><td>208</td><td>8</td><td>200</td><td>193</td><td>7</td><td>2</td></tr>
+</tbody></table>
+<p>Unscored and single-state characters cannot support the requested independent Mk estimation. Every exclusion is recorded in the individual reports. Whole-phenome rates sum retained character changes per branch duration, without division by character count.</p>
+<table><thead><tr><th>dataset</th><th>group</th><th>supplied_characters</th><th>variable_characters</th><th>mapped_characters</th><th>retained_characters</th><th>empty_group</th></tr></thead><tbody>
+<tr><td>Savimatrix</td><td>male_palp</td><td>170</td><td>158</td><td>150</td><td>147</td><td>FALSE</td></tr>
+<tr><td>Savimatrix</td><td>female_genitalia</td><td>22</td><td>20</td><td>19</td><td>19</td><td>FALSE</td></tr>
+<tr><td>Savimatrix</td><td>prosoma</td><td>40</td><td>37</td><td>34</td><td>33</td><td>FALSE</td></tr>
+<tr><td>Savimatrix</td><td>female_palp</td><td>11</td><td>10</td><td>9</td><td>9</td><td>FALSE</td></tr>
+<tr><td>Savimatrix</td><td>legs</td><td>18</td><td>18</td><td>18</td><td>18</td><td>FALSE</td></tr>
+<tr><td>Savimatrix</td><td>abdomen</td><td>5</td><td>5</td><td>5</td><td>5</td><td>FALSE</td></tr>
+<tr><td>Silva-Moreira</td><td>male_palp</td><td>127</td><td>109</td><td>104</td><td>100</td><td>FALSE</td></tr>
+<tr><td>Silva-Moreira</td><td>female_genitalia</td><td>31</td><td>25</td><td>25</td><td>24</td><td>FALSE</td></tr>
+<tr><td>Silva-Moreira</td><td>prosoma</td><td>34</td><td>28</td><td>28</td><td>28</td><td>FALSE</td></tr>
+<tr><td>Silva-Moreira</td><td>female_palp</td><td>7</td><td>6</td><td>6</td><td>6</td><td>FALSE</td></tr>
+<tr><td>Silva-Moreira</td><td>legs</td><td>27</td><td>21</td><td>20</td><td>18</td><td>FALSE</td></tr>
+<tr><td>Silva-Moreira</td><td>abdomen</td><td>24</td><td>14</td><td>12</td><td>12</td><td>FALSE</td></tr>
+<tr><td>Silva-Moreira</td><td>behaviour</td><td>6</td><td>5</td><td>5</td><td>5</td><td>FALSE</td></tr>
+</tbody></table>
+<h2>Character-group correlations</h2>
+<p>The following pairs meet the paper’s Bonferroni-adjusted criterion. Tests use mean branch rates, log(rate + 10<sup>−6</sup>), column z-scores and 1st–99th-percentile filtering. These nominal tests do not correct phylogenetic dependence among branches. Full coefficients and map-level uncertainty are in each report.</p>
+<table><thead><tr><th>dataset</th><th>group1</th><th>group2</th><th>n</th><th>r</th><th>p_bonferroni</th></tr></thead><tbody>
+<tr><td>Savimatrix</td><td>male_palp</td><td>prosoma</td><td>74</td><td>0.3612</td><td>0.02355</td></tr>
+<tr><td>Savimatrix</td><td>male_palp</td><td>female_palp</td><td>75</td><td>-0.355</td><td>0.02663</td></tr>
+<tr><td>Savimatrix</td><td>male_palp</td><td>legs</td><td>75</td><td>-0.4162</td><td>0.003058</td></tr>
+<tr><td>Savimatrix</td><td>female_palp</td><td>legs</td><td>76</td><td>0.5507</td><td>3.812e-06</td></tr>
+<tr><td>Silva-Moreira</td><td>prosoma</td><td>legs</td><td>51</td><td>-0.4522</td><td>0.01814</td></tr>
+<tr><td>Silva-Moreira</td><td>legs</td><td>abdomen</td><td>50</td><td>0.5494</td><td>0.0007547</td></tr>
+</tbody></table>
+<h2>Neff+ and Pc compared with whole-phenome rates</h2>
+<p>These are correlations of mean trajectories in complete 20-unit bins. Each dataset supplies only four or five bins. Detrended tests use n−3 degrees of freedom; neither detrending nor the map intervals correct temporal autocorrelation.</p>
+<table><thead><tr><th>dataset</th><th>metric</th><th>method</th><th>n</th><th>r</th><th>p_nominal</th><th>p_bonferroni</th></tr></thead><tbody>
+<tr><td>Savimatrix</td><td>Neff_plus</td><td>ordinary</td><td>4</td><td>0.684</td><td>0.316</td><td>1</td></tr>
+<tr><td>Savimatrix</td><td>Neff_plus</td><td>linear_detrended</td><td>4</td><td>-0.02387</td><td>0.9848</td><td>1</td></tr>
+<tr><td>Savimatrix</td><td>Pc</td><td>ordinary</td><td>4</td><td>-0.5905</td><td>0.4095</td><td>1</td></tr>
+<tr><td>Savimatrix</td><td>Pc</td><td>linear_detrended</td><td>4</td><td>-0.3076</td><td>0.8009</td><td>1</td></tr>
+<tr><td>Silva-Moreira</td><td>Neff_plus</td><td>ordinary</td><td>5</td><td>-0.7476</td><td>0.1463</td><td>0.5851</td></tr>
+<tr><td>Silva-Moreira</td><td>Neff_plus</td><td>linear_detrended</td><td>5</td><td>0.7743</td><td>0.2257</td><td>0.903</td></tr>
+<tr><td>Silva-Moreira</td><td>Pc</td><td>ordinary</td><td>5</td><td>0.7517</td><td>0.1429</td><td>0.5714</td></tr>
+<tr><td>Silva-Moreira</td><td>Pc</td><td>linear_detrended</td><td>5</td><td>0.8452</td><td>0.1548</td><td>0.6191</td></tr>
+</tbody></table>
+<p class="note">Savimatrix’s phenomic metric magnitudes depend appreciably on the acceleration cutoff and the small abdomen group. With the supplied groups, 97 of 1,000 abdomen histories have a zero 95th-percentile cutoff despite being nonconstant. The inclusive rule then marks zero-rate branches as accelerated. A strict-cutoff sensitivity and the flagged group reassignments are shown explicitly; reassignment reduces these cases to two while preserving the whole-phenome rates.</p>
+<p><a href="savimatrix/figures/group-threshold-sensitivity.pdf">Cutoff and grouping sensitivity figure</a></p>
+<h2>Interpretation and reproducibility</h2>
+<p>The complementary continuous-rate reconstruction retains the paper’s PARAMO, resolution 500, bandwidth rule, Markov kernel and Gamma scaling. Its extra LOESS step is unavailable for Silva-Moreira’s shortest branches and gives negative densities for Savimatrix abdomen. Separate, labelled kernel-only figures omit that secondary step and retain all groups. Original-method outputs and failures are preserved. These composite-event intensities have a different definition from the primary sums of individual character changes.</p>
+<p>The datasets differ in taxon sampling, character definitions, group composition and retained character counts. Silva-Moreira includes behaviour as a functional group. Compare each set of phenomic metrics with its own whole phenome; absolute rate and Neff+ differences between datasets are not controlled biological contrasts.</p>
+<p>Intervals describe conditional mapping uncertainty on the supplied tree and fitted model. The paper-matching primary optimization uses nstarts = 0 and does not guarantee a global optimum. Candidate and boundary diagnostics are retained. Character dependencies are omitted as explicitly requested.</p>
+<p>A fixed five-restart validation covered all 9 characters flagged by nested-model likelihood inconsistencies. Selected model changes: 0; largest selected mean-Q exit-rate change: 0.0288%. Residual nested-likelihood violations: 2; no further restarts were performed. <a href="../validation/nested-five-starts/selected-model-comparison.csv">Validation comparison</a>.</p>
+<p>Age axes use source time units because the calibration units were not supplied. Savimatrix uses a documented terminal rounding correction of at most 0.000002 units. The standalone tree files, rather than the obsolete embedded NEXUS tree, define the analyses.</p>
+<p><a href="../../analyses/reconstruction/README.md">Workflow and reproduction instructions</a> · <a href="provenance/jobs.csv">Slurm job history</a> · <a href="provenance/final-job-status.csv">Final job states</a> · <a href="provenance/pnhpp-kernel-independent-validation.md">Independent continuous-rate validation</a></p>
+</body></html>

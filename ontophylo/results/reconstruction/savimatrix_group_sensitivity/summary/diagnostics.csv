@@ -1,0 +1,11 @@
+"item","value"
+"groups",6
+"branches",78
+"maps",1000
+"plot_time_points",1000
+"complete_temporal_bins",4
+"bin_width",20
+"constant_region_map_vectors",0
+"zero_upper_cutoff_region_map_vectors",2
+"nonconstant_zero_upper_cutoff_vectors",2
+"maximum_primary_accelerated_branches",78

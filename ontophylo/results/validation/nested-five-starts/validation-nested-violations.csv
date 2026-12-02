@@ -1,0 +1,3 @@
+"dataset","character_id","simpler_model","richer_model","simpler_logLik","richer_logLik","richer_minus_simpler","violation"
+"savimatrix","CH039","ER","ARD",-4.56150523148618,-4.86401815056585,-0.302512919079674,TRUE
+"savimatrix","CH265","ER","ARD",-3.80146004144662,-3.89502256085233,-0.0935625194057081,TRUE

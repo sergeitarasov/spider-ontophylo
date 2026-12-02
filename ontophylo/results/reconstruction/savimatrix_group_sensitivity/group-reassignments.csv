@@ -1,0 +1,4 @@
+"character_id","source_group","sensitivity_group","status"
+"CH223","prosoma","abdomen","reassigned_same_maps"
+"CH224","prosoma","abdomen","not_retained_no_rate_change"
+"CH225","prosoma","legs","reassigned_same_maps"

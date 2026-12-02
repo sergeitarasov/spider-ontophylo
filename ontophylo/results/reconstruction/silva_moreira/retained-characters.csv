@@ -1,0 +1,194 @@
+"dataset","original_number","character_id","source_group","group","group_review","suggested_group","description","state_labels","n_states","observed_states","scored","missing","gap","preparation_status","unrestricted_ard_rates","included_for_fitting","exclusion_reason","selected_model","mean_q_exit_rate","mean_tree_rate"
+"silva_moreira",2,"CH002","male_palp","male_palp","supplied","","","",2,"0 1",27,1,0,"variable_no_gap",2,TRUE,"","ER",0.000762179073269798,0.000763968094855418
+"silva_moreira",3,"CH003","male_palp","male_palp","supplied","","","",2,"0 1",27,1,0,"variable_no_gap",2,TRUE,"","ER",0.0244843769591119,0.0246655607736032
+"silva_moreira",4,"CH004","male_palp","male_palp","supplied","","","",3,"0 1 2",26,2,0,"variable_no_gap",6,TRUE,"","ER",0.00158410843892828,0.0015841836076918
+"silva_moreira",5,"CH005","male_palp","male_palp","supplied","","","",5,"0 1 2 3 4",24,3,1,"review_applicability",20,TRUE,"","ER",0.0163835083775795,0.0165630846138132
+"silva_moreira",6,"CH006","male_palp","male_palp","supplied","","","",4,"0 1 2 3",24,3,1,"review_applicability",12,TRUE,"","ER",0.00631655042149753,0.00648340491309733
+"silva_moreira",7,"CH007","male_palp","male_palp","supplied","","","",2,"0 1",19,3,6,"review_applicability",2,TRUE,"","ARD",0.0505508971539272,0.0349339185219768
+"silva_moreira",8,"CH008","male_palp","male_palp","supplied","","","",3,"0 1 2",27,1,0,"variable_no_gap",6,TRUE,"","ER",0.0066600120941045,0.00677247392196154
+"silva_moreira",9,"CH009","male_palp","male_palp","supplied","","","",3,"0 1 2",27,1,0,"variable_no_gap",6,TRUE,"","SYM",0.0118996171559662,0.0168699534384942
+"silva_moreira",10,"CH010","male_palp","male_palp","supplied","","","",3,"0 1 2",27,1,0,"variable_no_gap",6,TRUE,"","ER",0.00238861785563569,0.00240511111316086
+"silva_moreira",11,"CH011","male_palp","male_palp","supplied","","","",2,"0 1",27,1,0,"variable_no_gap",2,TRUE,"","ER",0.00354671650156113,0.00357776297916913
+"silva_moreira",12,"CH012","male_palp","male_palp","supplied","","","",2,"0 1",27,1,0,"variable_no_gap",2,TRUE,"","ER",0.00245914524371663,0.00247844635432592
+"silva_moreira",13,"CH013","male_palp","male_palp","supplied","","","",2,"0 1",27,1,0,"variable_no_gap",2,TRUE,"","ARD",0.010058941989561,0.00944814223553718
+"silva_moreira",14,"CH014","male_palp","male_palp","supplied","","","",2,"0 1",27,1,0,"variable_no_gap",2,TRUE,"","ARD",0.0032361875413902,0.0024186389731816
+"silva_moreira",18,"CH018","male_palp","male_palp","supplied","","","",2,"0 1",27,1,0,"variable_no_gap",2,TRUE,"","ARD",0.00648381591730697,0.00271553990100519
+"silva_moreira",19,"CH019","male_palp","male_palp","supplied","","","",3,"2 3 4",27,1,0,"variable_no_gap",6,TRUE,"","ER",0.00478431731011159,0.00486290968113933
+"silva_moreira",20,"CH020","male_palp","male_palp","supplied","","","",4,"1 2 3 4",27,1,0,"variable_no_gap",12,TRUE,"","ER",0.00408386308980774,0.00408470173363051
+"silva_moreira",21,"CH021","male_palp","male_palp","supplied","","","",2,"0 1",27,1,0,"variable_no_gap",2,TRUE,"","ARD",0.0164202126691307,0.00847556029930932
+"silva_moreira",22,"CH022","male_palp","male_palp","supplied","","","",3,"0 1 2",5,1,22,"review_applicability",6,TRUE,"","ER",0.0596789811469876,0.0594464008795558
+"silva_moreira",23,"CH023","male_palp","male_palp","supplied","","","",2,"0 1",27,1,0,"variable_no_gap",2,TRUE,"","ER",0.000762191564163638,0.000757560161161384
+"silva_moreira",24,"CH024","male_palp","male_palp","supplied","","","",2,"0 1",27,1,0,"variable_no_gap",2,TRUE,"","ER",0.00158872958043934,0.00159984744561055
+"silva_moreira",25,"CH025","male_palp","male_palp","supplied","","","",3,"0 1 2",27,1,0,"variable_no_gap",6,TRUE,"","ER",0.00531088128155997,0.00538124031772344
+"silva_moreira",26,"CH026","male_palp","male_palp","supplied","","","",4,"0 1 2 3",27,1,0,"variable_no_gap",12,TRUE,"","ER",0.00906683538237859,0.0091391374329582
+"silva_moreira",27,"CH027","male_palp","male_palp","supplied","","","",2,"0 1",27,1,0,"variable_no_gap",2,TRUE,"","ARD",0.0299061410672047,0.0131327041096069
+"silva_moreira",28,"CH028","male_palp","male_palp","supplied","","","",3,"0 1 2",27,1,0,"variable_no_gap",6,TRUE,"","SYM",0.00958298646242075,0.0114922730839341
+"silva_moreira",29,"CH029","male_palp","male_palp","supplied","","","",3,"0 1 2",27,1,0,"variable_no_gap",6,TRUE,"","ER",0.00329842020751696,0.00331290171981571
+"silva_moreira",30,"CH030","male_palp","male_palp","supplied","","","",2,"0 1",5,1,22,"review_applicability",2,TRUE,"","ER",0.00320151504122487,0.00328869397030492
+"silva_moreira",31,"CH031","male_palp","male_palp","supplied","","","",2,"0 1",3,1,24,"review_applicability",2,TRUE,"","ER",0.00554888143760716,0.00566746135605697
+"silva_moreira",32,"CH032","male_palp","male_palp","supplied","","","",2,"0 1",27,1,0,"variable_no_gap",2,TRUE,"","ER",0.00278190423710567,0.00288001019915206
+"silva_moreira",33,"CH033","male_palp","male_palp","supplied","","","",2,"0 1",27,1,0,"variable_no_gap",2,TRUE,"","ER",0.00164023760024111,0.00162334320248868
+"silva_moreira",34,"CH034","male_palp","male_palp","supplied","","","",2,"0 1",27,1,0,"variable_no_gap",2,TRUE,"","ER",0.000756349059523985,0.000754000197998031
+"silva_moreira",35,"CH035","male_palp","male_palp","supplied","","","",2,"0 1",27,1,0,"variable_no_gap",2,TRUE,"","ER",0.00158885366882791,0.00159486349718186
+"silva_moreira",40,"CH040","male_palp","male_palp","supplied","","","",2,"0 1",27,1,0,"variable_no_gap",2,TRUE,"","ER",0.000742474718714959,0.000741184330609963
+"silva_moreira",43,"CH043","male_palp","male_palp","supplied","","","",2,"0 1",26,2,0,"variable_no_gap",2,TRUE,"","ER",0.0082219940925017,0.00829613815587636
+"silva_moreira",45,"CH045","male_palp","male_palp","supplied","","","",2,"0 1",27,1,0,"variable_no_gap",2,TRUE,"","ER",0.00163326607180091,0.0016397190330401
+"silva_moreira",46,"CH046","male_palp","male_palp","supplied","","","",2,"0 1",27,1,0,"variable_no_gap",2,TRUE,"","ER",0.00340119563999655,0.00339620485783816
+"silva_moreira",47,"CH047","male_palp","male_palp","supplied","","","",3,"0 1 2",27,1,0,"variable_no_gap",6,TRUE,"","ER",0.00548901095872568,0.00553716670427827
+"silva_moreira",50,"CH050","male_palp","male_palp","supplied","","","",4,"0 1 2 3",27,1,0,"variable_no_gap",12,TRUE,"","ER",0.00671465483460964,0.00678884975251296
+"silva_moreira",51,"CH051","male_palp","male_palp","supplied","","","",3,"0 1 3",27,1,0,"variable_no_gap",6,TRUE,"","SYM",0.00755546151215485,0.006110320773578
+"silva_moreira",53,"CH053","male_palp","male_palp","supplied","","","",2,"0 1",27,1,0,"variable_no_gap",2,TRUE,"","ER",0.000746360832580139,0.000740472337977292
+"silva_moreira",54,"CH054","male_palp","male_palp","supplied","","","",2,"0 1",24,4,0,"variable_no_gap",2,TRUE,"","ER",0.0112976273056426,0.0114260577690958
+"silva_moreira",55,"CH055","male_palp","male_palp","supplied","","","",2,"0 1",24,4,0,"variable_no_gap",2,TRUE,"","ER",0.00266577498506004,0.0026379327040441
+"silva_moreira",56,"CH056","male_palp","male_palp","supplied","","","",2,"0 1",24,4,0,"variable_no_gap",2,TRUE,"","ER",0.00262859692912818,0.00263294875561541
+"silva_moreira",57,"CH057","male_palp","male_palp","supplied","","","",2,"0 2",27,1,0,"variable_no_gap",2,TRUE,"","ER",0.000968732369231848,0.000974005921493208
+"silva_moreira",59,"CH059","male_palp","male_palp","supplied","","","",7,"0 1 2 3 4 5 6",27,1,0,"variable_no_gap",42,TRUE,"","ER",0.00922020323317705,0.00933137544377922
+"silva_moreira",60,"CH060","male_palp","male_palp","supplied","","","",2,"0 1",27,1,0,"variable_no_gap",2,TRUE,"","ER",0.000771454565238021,0.000771800013814793
+"silva_moreira",61,"CH061","male_palp","male_palp","supplied","","","",2,"0 1",27,1,0,"variable_no_gap",2,TRUE,"","ER",0.00617024328740415,0.00625699125590812
+"silva_moreira",62,"CH062","male_palp","male_palp","supplied","","","",2,"0 1",8,1,19,"review_applicability",2,TRUE,"","ER",0.00243361251894311,0.00251191000806143
+"silva_moreira",64,"CH064","male_palp","male_palp","supplied","","","",2,"0 1",27,1,0,"variable_no_gap",2,TRUE,"","ER",0.000742524289685743,0.000740472337977292
+"silva_moreira",65,"CH065","male_palp","male_palp","supplied","","","",3,"0 2 3",27,1,0,"variable_no_gap",6,TRUE,"","SYM",0.035591871707128,0.00778279146772094
+"silva_moreira",67,"CH067","male_palp","male_palp","supplied","","","",3,"0 1 2",27,1,0,"variable_no_gap",6,TRUE,"","ER",0.00455121084007975,0.00454393698170296
+"silva_moreira",68,"CH068","male_palp","male_palp","supplied","","","",2,"0 1",27,1,0,"variable_no_gap",2,TRUE,"","ARD",0.0158470721601124,0.0115349926418943
+"silva_moreira",69,"CH069","male_palp","male_palp","supplied","","","",2,"0 1",27,1,0,"variable_no_gap",2,TRUE,"","ER",0.0025053698359451,0.00252401388281683
+"silva_moreira",70,"CH070","male_palp","male_palp","supplied","","","",3,"0 1 2",27,1,0,"variable_no_gap",6,TRUE,"","ER",0.00633538813581998,0.00647770897203597
+"silva_moreira",71,"CH071","male_palp","male_palp","supplied","","","",2,"0 1",27,1,0,"variable_no_gap",2,TRUE,"","ER",0.0060510179825435,0.00609608092092459
+"silva_moreira",72,"CH072","male_palp","male_palp","supplied","","","",2,"0 1",27,1,0,"variable_no_gap",2,TRUE,"","ER",0.000762161315988396,0.000764680087488088
+"silva_moreira",73,"CH073","male_palp","male_palp","supplied","","","",2,"0 1",25,1,2,"review_applicability",2,TRUE,"","ER",0.00538861215627445,0.00551651891793083
+"silva_moreira",74,"CH074","male_palp","male_palp","supplied","","","",2,"0 1",25,1,2,"review_applicability",2,TRUE,"","ER",0.00293249406625214,0.00297114525613389
+"silva_moreira",75,"CH075","male_palp","male_palp","supplied","","","",2,"0 1",25,1,2,"review_applicability",2,TRUE,"","ARD",0.0348024580307955,0.0161978323932533
+"silva_moreira",76,"CH076","male_palp","male_palp","supplied","","","",3,"0 2 3",25,1,2,"review_applicability",6,TRUE,"","ER",0.00779954775808621,0.0077742475561289
+"silva_moreira",77,"CH077","male_palp","male_palp","supplied","","","",2,"0 1",23,3,2,"review_applicability",2,TRUE,"","ER",0.00198453380064904,0.00200425926096738
+"silva_moreira",78,"CH078","male_palp","male_palp","supplied","","","",2,"0 1",25,1,2,"review_applicability",2,TRUE,"","ER",0.000834815719716097,0.000854391159204568
+"silva_moreira",79,"CH079","male_palp","male_palp","supplied","","","",3,"0 2 4",24,2,2,"review_applicability",6,TRUE,"","ER",0.0107480243862031,0.010978214403146
+"silva_moreira",80,"CH080","male_palp","male_palp","supplied","","","",2,"0 1",25,1,2,"review_applicability",2,TRUE,"","ER",0.00995710793220914,0.00995009704156987
+"silva_moreira",81,"CH081","male_palp","male_palp","supplied","","","",2,"0 1",27,1,0,"variable_no_gap",2,TRUE,"","ARD",0.00125567900665451,0.000750440234834679
+"silva_moreira",82,"CH082","male_palp","male_palp","supplied","","","",2,"0 1",27,1,0,"variable_no_gap",2,TRUE,"","ARD",0.00280544089399791,0.00154929596869095
+"silva_moreira",83,"CH083","male_palp","male_palp","supplied","","","",2,"0 1",27,1,0,"variable_no_gap",2,TRUE,"","ER",0.00158868360683593,0.00158204762979379
+"silva_moreira",85,"CH085","male_palp","male_palp","supplied","","","",2,"0 1",27,1,0,"variable_no_gap",2,TRUE,"","ER",0.00158867142056896,0.0015891675561205
+"silva_moreira",86,"CH086","male_palp","male_palp","supplied","","","",2,"0 1",24,1,3,"review_applicability",2,TRUE,"","ER",0.000962418275174702,0.00100034964890202
+"silva_moreira",87,"CH087","male_palp","male_palp","supplied","","","",2,"0 1",24,1,3,"review_applicability",2,TRUE,"","ER",0.00299971267774975,0.00298609710141997
+"silva_moreira",88,"CH088","male_palp","male_palp","supplied","","","",3,"0 1 2",19,1,8,"review_applicability",6,TRUE,"","SYM",0.0143619060896296,0.0192508568021443
+"silva_moreira",89,"CH089","male_palp","male_palp","supplied","","","",2,"0 1",19,1,8,"review_applicability",2,TRUE,"","ER",0.00415266252877115,0.00423635616438932
+"silva_moreira",90,"CH090","male_palp","male_palp","supplied","","","",3,"0 1 2",27,1,0,"variable_no_gap",6,TRUE,"","ER",0.0195427212995055,0.0196267889121943
+"silva_moreira",91,"CH091","male_palp","male_palp","supplied","","","",2,"0 1",27,1,0,"variable_no_gap",2,TRUE,"","ARD",0.0308751090604139,0.0233633262484489
+"silva_moreira",92,"CH092","male_palp","male_palp","supplied","","","",2,"0 1",27,1,0,"variable_no_gap",2,TRUE,"","ER",0.00165616917275367,0.00167887862783698
+"silva_moreira",93,"CH093","male_palp","male_palp","supplied","","","",2,"0 1",27,1,0,"variable_no_gap",2,TRUE,"","ER",0.0105056611088607,0.0106741935489957
+"silva_moreira",94,"CH094","male_palp","male_palp","supplied","","","",2,"0 1",27,1,0,"variable_no_gap",2,TRUE,"","ER",0.000752708406842848,0.000744032301140645
+"silva_moreira",95,"CH095","male_palp","male_palp","supplied","","","",2,"0 1",18,1,9,"review_applicability",2,TRUE,"","ER",0.0010683780116252,0.00109931662484321
+"silva_moreira",98,"CH098","male_palp","male_palp","supplied","","","",2,"0 1",27,1,0,"variable_no_gap",2,TRUE,"","ER",0.0015887186127255,0.00159343951191652
+"silva_moreira",99,"CH099","male_palp","male_palp","supplied","","","",3,"0 1 2",24,1,3,"review_applicability",6,TRUE,"","ER",0.00693211954101266,0.00703021525498825
+"silva_moreira",100,"CH100","male_palp","male_palp","supplied","","","",2,"0 1",24,1,3,"review_applicability",2,TRUE,"","ER",0.00289539781456151,0.00290635392656087
+"silva_moreira",101,"CH101","male_palp","male_palp","supplied","","","",2,"0 1",24,1,3,"review_applicability",2,TRUE,"","ARD",0.00730004102355056,0.00559270212962657
+"silva_moreira",104,"CH104","male_palp","male_palp","supplied","","","",2,"0 1",27,1,0,"variable_no_gap",2,TRUE,"","ER",0.00576414125285794,0.00586325933004135
+"silva_moreira",105,"CH105","male_palp","male_palp","supplied","","","",3,"0 1 2",12,2,14,"review_applicability",6,TRUE,"","ER",0.00569402491940932,0.00573723663405867
+"silva_moreira",106,"CH106","male_palp","male_palp","supplied","","","",3,"0 1 2",12,2,14,"review_applicability",6,TRUE,"","ER",0.00550961440524867,0.00549088718315469
+"silva_moreira",107,"CH107","male_palp","male_palp","supplied","","","",3,"0 1 2",12,2,14,"review_applicability",6,TRUE,"","ER",0.0445748580456856,0.0445878266283557
+"silva_moreira",109,"CH109","male_palp","male_palp","supplied","","","",2,"0 1",27,1,0,"variable_no_gap",2,TRUE,"","ARD",0.0108518836893553,0.00889705993785024
+"silva_moreira",110,"CH110","male_palp","male_palp","supplied","","","",2,"0 1",27,1,0,"variable_no_gap",2,TRUE,"","ER",0.000968591635133683,0.000988245774146617
+"silva_moreira",111,"CH111","male_palp","male_palp","supplied","","","",2,"0 1",27,1,0,"variable_no_gap",2,TRUE,"","ARD",0.00459039235783364,0.00474614288938138
+"silva_moreira",112,"CH112","male_palp","male_palp","supplied","","","",3,"0 1 2",19,1,8,"review_applicability",6,TRUE,"","ER",0.00519190112876391,0.00523172186486264
+"silva_moreira",113,"CH113","male_palp","male_palp","supplied","","","",4,"0 1 2 3",19,1,8,"review_applicability",12,TRUE,"","ER",0.00695574731190657,0.00706937484978513
+"silva_moreira",114,"CH114","male_palp","male_palp","supplied","","","",3,"0 2 4",19,1,8,"review_applicability",6,TRUE,"","ER",0.0135907377295407,0.0135584757039438
+"silva_moreira",115,"CH115","male_palp","male_palp","supplied","","","",2,"0 1",19,1,8,"review_applicability",2,TRUE,"","ER",0.00232495482674588,0.00235313565097591
+"silva_moreira",116,"CH116","male_palp","male_palp","supplied","","","",2,"0 1",12,1,15,"review_applicability",2,TRUE,"","ER",0.00195097317792977,0.00203772291470289
+"silva_moreira",117,"CH117","male_palp","male_palp","supplied","","","",2,"0 1",12,1,15,"review_applicability",2,TRUE,"","ER",0.00195087809331135,0.00204840280419295
+"silva_moreira",118,"CH118","male_palp","male_palp","supplied","","","",2,"0 1",19,1,8,"review_applicability",2,TRUE,"","ARD",0.0138296048407104,0.0102776136525983
+"silva_moreira",119,"CH119","male_palp","male_palp","supplied","","","",2,"0 1",19,1,8,"review_applicability",2,TRUE,"","ARD",0.00320632322217271,0.00275541148843473
+"silva_moreira",121,"CH121","male_palp","male_palp","supplied","","","",2,"0 1",19,1,8,"review_applicability",2,TRUE,"","ER",0.00401762804431844,0.00411674140210068
+"silva_moreira",123,"CH123","male_palp","male_palp","supplied","","","",2,"0 1",11,1,16,"review_applicability",2,TRUE,"","ER",0.00232569724757156,0.00241935096581427
+"silva_moreira",125,"CH125","male_palp","male_palp","supplied","","","",2,"0 1",27,1,0,"variable_no_gap",2,TRUE,"","ER",0.000771540697414175,0.000771800013814793
+"silva_moreira",126,"CH126","male_palp","male_palp","supplied","","","",3,"0 1 2",27,1,0,"variable_no_gap",6,TRUE,"","ER",0.00328530122477682,0.00327872607344753
+"silva_moreira",129,"CH129","female_genitalia","female_genitalia","supplied","","","",2,"0 1",28,0,0,"variable_no_gap",2,TRUE,"","ER",0.00160963823730418,0.00159415150454919
+"silva_moreira",130,"CH130","female_genitalia","female_genitalia","supplied","","","",2,"0 1",28,0,0,"variable_no_gap",2,TRUE,"","ER",0.000734829785825051,0.000735488389548599
+"silva_moreira",132,"CH132","female_genitalia","female_genitalia","supplied","","","",2,"0 1",28,0,0,"variable_no_gap",2,TRUE,"","ER",0.0130262557345989,0.0129354821503572
+"silva_moreira",133,"CH133","female_genitalia","female_genitalia","supplied","","","",2,"0 1",15,0,13,"review_applicability",2,TRUE,"","ER",0.0227649541765831,0.0227844762380878
+"silva_moreira",134,"CH134","female_genitalia","female_genitalia","supplied","","","",2,"0 1",15,0,13,"review_applicability",2,TRUE,"","ER",0.00484701422125298,0.00485365377691462
+"silva_moreira",135,"CH135","female_genitalia","female_genitalia","supplied","","","",2,"0 1",27,1,0,"variable_no_gap",2,TRUE,"","ER",0.00162468797274178,0.00161764726142732
+"silva_moreira",136,"CH136","female_genitalia","female_genitalia","supplied","","","",2,"0 1",28,0,0,"variable_no_gap",2,TRUE,"","ER",0.00240470580963161,0.00241223103948756
+"silva_moreira",138,"CH138","female_genitalia","female_genitalia","supplied","","","",2,"0 1",4,2,22,"review_applicability",2,TRUE,"","ER",0.00437711382723112,0.00449338550478336
+"silva_moreira",139,"CH139","female_genitalia","female_genitalia","supplied","","","",2,"0 1",28,0,0,"variable_no_gap",2,TRUE,"","ER",0.000735566385244187,0.000734064404283258
+"silva_moreira",140,"CH140","female_genitalia","female_genitalia","supplied","","","",2,"0 1",28,0,0,"variable_no_gap",2,TRUE,"","ER",0.000733331729187746,0.000734064404283258
+"silva_moreira",141,"CH141","female_genitalia","female_genitalia","supplied","","","",3,"0 1 2",28,0,0,"variable_no_gap",6,TRUE,"","ER",0.00320945167895377,0.00325167035340605
+"silva_moreira",142,"CH142","female_genitalia","female_genitalia","supplied","","","",2,"0 1",28,0,0,"variable_no_gap",2,TRUE,"","ARD",0.00887863389900159,0.00915551326350962
+"silva_moreira",143,"CH143","female_genitalia","female_genitalia","supplied","","","",3,"0 1 2",8,0,20,"review_applicability",6,TRUE,"","ER",0.0239426049429848,0.0240646389916293
+"silva_moreira",144,"CH144","female_genitalia","female_genitalia","supplied","","","",2,"0 1",8,0,20,"review_applicability",2,TRUE,"","ER",0.00892417018605393,0.00890631584207495
+"silva_moreira",145,"CH145","female_genitalia","female_genitalia","supplied","","","",2,"0 1",12,0,16,"review_applicability",2,TRUE,"","ER",0.00171570273256811,0.00173299006791993
+"silva_moreira",149,"CH149","female_genitalia","female_genitalia","supplied","","","",4,"0 1 2 3",28,0,0,"variable_no_gap",12,TRUE,"","ER",0.00727511266480767,0.00739190751238485
+"silva_moreira",150,"CH150","female_genitalia","female_genitalia","supplied","","","",3,"0 1 2",28,0,0,"variable_no_gap",6,TRUE,"","ER",0.00149420539827381,0.00148735260964862
+"silva_moreira",151,"CH151","female_genitalia","female_genitalia","supplied","","","",2,"0 1",28,0,0,"variable_no_gap",2,TRUE,"","ER",0.00173415580591392,0.00172373416369522
+"silva_moreira",152,"CH152","female_genitalia","female_genitalia","supplied","","","",2,"0 1",28,0,0,"variable_no_gap",2,TRUE,"","ER",0.00151285551591812,0.00151796829285345
+"silva_moreira",153,"CH153","female_genitalia","female_genitalia","supplied","","","",2,"0 1",28,0,0,"variable_no_gap",2,TRUE,"","ARD",0.00573973074034862,0.00659091580063057
+"silva_moreira",154,"CH154","female_genitalia","female_genitalia","supplied","","","",2,"0 1",28,0,0,"variable_no_gap",2,TRUE,"","ER",0.000748644672090557,0.000749016249569338
+"silva_moreira",156,"CH156","female_genitalia","female_genitalia","supplied","","","",6,"0 1 2 3 5 6",28,0,0,"variable_no_gap",30,TRUE,"","ER",0.0049072812163165,0.00489352536434416
+"silva_moreira",157,"CH157","female_genitalia","female_genitalia","supplied","","","",2,"0 1",28,0,0,"variable_no_gap",2,TRUE,"","ER",0.00174291469041023,0.00177286165534948
+"silva_moreira",158,"CH158","female_genitalia","female_genitalia","supplied","","","",4,"0 1 2 3",28,0,0,"variable_no_gap",12,TRUE,"","ER",0.0050754603890947,0.00509359529412457
+"silva_moreira",159,"CH159","prosoma","prosoma","supplied","","","",3,"0 1 2",28,0,0,"variable_no_gap",6,TRUE,"","ER",0.00905624382124471,0.00913771344769286
+"silva_moreira",160,"CH160","prosoma","prosoma","supplied","","","",3,"0 1 2",28,0,0,"variable_no_gap",6,TRUE,"","ER",0.00920969451844839,0.00943675035341445
+"silva_moreira",162,"CH162","prosoma","prosoma","supplied","","","",2,"0 1",28,0,0,"variable_no_gap",2,TRUE,"","ER",0.00513685878212324,0.00518615433637173
+"silva_moreira",163,"CH163","prosoma","prosoma","supplied","","","",2,"0 1",28,0,0,"variable_no_gap",2,TRUE,"","ARD",0.0147264457406673,0.010167966787167
+"silva_moreira",164,"CH164","prosoma","prosoma","supplied","","","",2,"0 1",28,0,0,"variable_no_gap",2,TRUE,"","ER",0.000747095890922949,0.000746168279038656
+"silva_moreira",165,"CH165","prosoma","prosoma","supplied","","","",2,"0 1",27,1,0,"variable_no_gap",2,TRUE,"","ER",0.00348743509401279,0.00352436353171884
+"silva_moreira",166,"CH166","prosoma","prosoma","supplied","","","",2,"0 1",28,0,0,"variable_no_gap",2,TRUE,"","ER",0.000775711903218314,0.000772512006447464
+"silva_moreira",168,"CH168","prosoma","prosoma","supplied","","","",2,"0 1",27,1,0,"variable_no_gap",2,TRUE,"","ER",0.000741947020246792,0.00073691237481394
+"silva_moreira",169,"CH169","prosoma","prosoma","supplied","","","",2,"0 1",22,6,0,"variable_no_gap",2,TRUE,"","ARD",0.0076898605280875,0.00578351615518225
+"silva_moreira",170,"CH170","prosoma","prosoma","supplied","","","",3,"0 1 2",27,1,0,"variable_no_gap",6,TRUE,"","ER",0.00236134849021265,0.0023994151720995
+"silva_moreira",171,"CH171","prosoma","prosoma","supplied","","","",3,"0 1 2",27,1,0,"variable_no_gap",6,TRUE,"","ER",0.0101497882060504,0.010470563656052
+"silva_moreira",172,"CH172","prosoma","prosoma","supplied","","","",2,"0 1",24,4,0,"variable_no_gap",2,TRUE,"","ER",0.00443787290432472,0.00442147424888364
+"silva_moreira",173,"CH173","prosoma","prosoma","supplied","","","",3,"0 1 2",28,0,0,"variable_no_gap",6,TRUE,"","ER",0.00149259106065063,0.00148877659491396
+"silva_moreira",174,"CH174","prosoma","prosoma","supplied","","","",2,"0 1",27,1,0,"variable_no_gap",2,TRUE,"","ER",0.00198326458970413,0.00197506756302789
+"silva_moreira",175,"CH175","prosoma","prosoma","supplied","","","",2,"0 1",28,0,0,"variable_no_gap",2,TRUE,"","ER",0.0146220515060918,0.0146286006308475
+"silva_moreira",176,"CH176","prosoma","prosoma","supplied","","","",2,"0 1",27,1,0,"variable_no_gap",2,TRUE,"","ARD",0.00767413912973369,0.00869200605964114
+"silva_moreira",177,"CH177","prosoma","prosoma","supplied","","","",2,"0 1",27,1,0,"variable_no_gap",2,TRUE,"","ER",0.00074485096065656,0.000740472337977292
+"silva_moreira",178,"CH178","prosoma","prosoma","supplied","","","",3,"0 1 2",27,1,0,"variable_no_gap",6,TRUE,"","ER",0.00150684089212041,0.00150159246230203
+"silva_moreira",179,"CH179","prosoma","prosoma","supplied","","","",2,"0 1",28,0,0,"variable_no_gap",2,TRUE,"","ER",0.00152848909023983,0.00153220814550686
+"silva_moreira",180,"CH180","prosoma","prosoma","supplied","","","",3,"0 1 2",23,2,3,"review_applicability",6,TRUE,"","ER",0.00270998494913515,0.00271197993784183
+"silva_moreira",181,"CH181","prosoma","prosoma","supplied","","","",2,"0 1",24,1,3,"review_applicability",2,TRUE,"","ER",0.00176656503670787,0.00176004578796141
+"silva_moreira",182,"CH182","prosoma","prosoma","supplied","","","",3,"0 1 3",20,5,3,"review_applicability",6,TRUE,"","ER",0.00416357307412906,0.00426910782549216
+"silva_moreira",183,"CH183","prosoma","prosoma","supplied","","","",3,"0 1 2",27,1,0,"variable_no_gap",6,TRUE,"","SYM",0.00556242196769848,0.00626411118223482
+"silva_moreira",184,"CH184","prosoma","prosoma","supplied","","","",2,"0 1",27,1,0,"variable_no_gap",2,TRUE,"","ARD",0.00854888570122015,0.00828332228848829
+"silva_moreira",185,"CH185","prosoma","prosoma","supplied","","","",2,"0 1",27,1,0,"variable_no_gap",2,TRUE,"","ER",0.000750278676402302,0.000749016249569338
+"silva_moreira",186,"CH186","prosoma","prosoma","supplied","","","",3,"2 3 4",27,1,0,"variable_no_gap",6,TRUE,"","ER",0.0032429398030319,0.00327659009554952
+"silva_moreira",187,"CH187","prosoma","prosoma","supplied","","","",2,"0 1",28,0,0,"variable_no_gap",2,TRUE,"","ARD",0.00125672348254106,0.00075186422010002
+"silva_moreira",189,"CH189","female_palp","female_palp","supplied","","","",2,"0 1",28,0,0,"variable_no_gap",2,TRUE,"","ER",0.0024557963487048,0.00245067864165177
+"silva_moreira",191,"CH191","female_palp","female_palp","supplied","","","",2,"0 1",28,0,0,"variable_no_gap",2,TRUE,"","ER",0.000762028522338923,0.000764680087488088
+"silva_moreira",192,"CH192","female_palp","female_palp","supplied","","","",2,"0 1",28,0,0,"variable_no_gap",2,TRUE,"","ER",0.00074826395301732,0.000748304256936667
+"silva_moreira",193,"CH193","female_palp","female_palp","supplied","","","",2,"0 1",28,0,0,"variable_no_gap",2,TRUE,"","ER",0.00245332900223035,0.00245352661218245
+"silva_moreira",194,"CH194","female_palp","female_palp","supplied","","","",5,"1 2 3 4 5",28,0,0,"variable_no_gap",20,TRUE,"","ER",0.0107447574919701,0.0107226090480173
+"silva_moreira",195,"CH195","female_palp","female_palp","supplied","","","",5,"2 3 4 5 6",28,0,0,"variable_no_gap",20,TRUE,"","ER",0.0129595924710352,0.0131512159180563
+"silva_moreira",197,"CH197","prosoma","prosoma","supplied","","","",2,"0 1",28,0,0,"variable_no_gap",2,TRUE,"","ER",0.0101296530800694,0.0102170942788213
+"silva_moreira",201,"CH201","legs","legs","supplied","","","",2,"0 1",28,0,0,"variable_no_gap",2,TRUE,"","ER",0.0026413217310597,0.00266071646828956
+"silva_moreira",202,"CH202","legs","legs","supplied","","","",2,"0 1",28,0,0,"variable_no_gap",2,TRUE,"","ER",0.000734765572640725,0.000735488389548599
+"silva_moreira",203,"CH203","legs","legs","supplied","","","",2,"0 1",28,0,0,"variable_no_gap",2,TRUE,"","ER",0.00227876831190043,0.00225630465293273
+"silva_moreira",205,"CH205","legs","legs","supplied","","","",2,"0 1",28,0,0,"variable_no_gap",2,TRUE,"","ER",0.00154776926915026,0.00155143194658896
+"silva_moreira",206,"CH206","legs","legs","supplied","","","",2,"0 1",28,0,0,"variable_no_gap",2,TRUE,"","ARD",0.0288302670044623,0.00893052359158575
+"silva_moreira",208,"CH208","legs","legs","supplied","","","",2,"0 1",28,0,0,"variable_no_gap",2,TRUE,"","ER",0.000754322694605402,0.000749016249569338
+"silva_moreira",209,"CH209","legs","legs","supplied","","","",3,"0 1 2",26,0,2,"review_applicability",6,TRUE,"","ER",0.00746079730902327,0.00763612098539083
+"silva_moreira",211,"CH211","legs","legs","supplied","","","",2,"0 1",28,0,0,"variable_no_gap",2,TRUE,"","ARD",0.414255463170301,0.0585322023392069
+"silva_moreira",212,"CH212","legs","legs","supplied","","","",2,"0 1",28,0,0,"variable_no_gap",2,TRUE,"","ER",0.000734822802747547,0.000727656470589224
+"silva_moreira",214,"CH214","legs","legs","supplied","","","",2,"0 1",28,0,0,"variable_no_gap",2,TRUE,"","ER",0.00368005097547788,0.00374294526994868
+"silva_moreira",215,"CH215","legs","legs","supplied","","","",2,"0 1",28,0,0,"variable_no_gap",2,TRUE,"","ER",0.00501741825062684,0.00501883606769417
+"silva_moreira",216,"CH216","legs","legs","supplied","","","",2,"0 1",28,0,0,"variable_no_gap",2,TRUE,"","ARD",0.414309236815419,0.057929144579335
+"silva_moreira",217,"CH217","legs","legs","supplied","","","",2,"0 1",28,0,0,"variable_no_gap",2,TRUE,"","ER",0.000754352994391655,0.000751152227467349
+"silva_moreira",219,"CH219","legs","legs","supplied","","","",2,"0 1",28,0,0,"variable_no_gap",2,TRUE,"","ER",0.00371547159809831,0.00375433715207141
+"silva_moreira",221,"CH221","legs","legs","supplied","","","",2,"0 1",28,0,0,"variable_no_gap",2,TRUE,"","ER",0.00359659003331173,0.00364397829400748
+"silva_moreira",222,"CH222","legs","legs","supplied","","","",2,"0 1",28,0,0,"variable_no_gap",2,TRUE,"","ER",0.00343004551951172,0.00352863548751487
+"silva_moreira",223,"CH223","legs","legs","supplied","","","",2,"0 1",28,0,0,"variable_no_gap",2,TRUE,"","ER",0.00342984060737618,0.0035350434212089
+"silva_moreira",224,"CH224","legs","legs","supplied","","","",2,"0 1",28,0,0,"variable_no_gap",2,TRUE,"","ARD",0.00322443556935461,0.00314629544377082
+"silva_moreira",227,"CH227","abdomen","abdomen","supplied","","","",2,"0 1",27,1,0,"variable_no_gap",2,TRUE,"","ER",0.000741957525876794,0.000741896323242633
+"silva_moreira",228,"CH228","abdomen","abdomen","supplied","","","",3,"0 1 2",27,1,0,"variable_no_gap",6,TRUE,"","SYM",0.015367968792121,0.0211483171682111
+"silva_moreira",229,"CH229","abdomen","abdomen","supplied","","","",2,"0 2",27,1,0,"variable_no_gap",2,TRUE,"","ER",0.000800290589100112,0.000806687652815646
+"silva_moreira",230,"CH230","abdomen","abdomen","supplied","","","",2,"0 1",27,1,0,"variable_no_gap",2,TRUE,"","ER",0.00333519506006452,0.00322176666283389
+"silva_moreira",231,"CH231","abdomen","abdomen","supplied","","","",2,"0 1",27,1,0,"variable_no_gap",2,TRUE,"","ER",0.00074221553578904,0.00073691237481394
+"silva_moreira",232,"CH232","abdomen","abdomen","supplied","","","",2,"0 1",27,1,0,"variable_no_gap",2,TRUE,"","ER",0.00192039366759754,0.00193021202716965
+"silva_moreira",242,"CH242","abdomen","abdomen","supplied","","","",5,"0 1 2 3 4",25,3,0,"variable_no_gap",20,TRUE,"","ER",0.00433289016705172,0.00429758753079898
+"silva_moreira",244,"CH244","abdomen","abdomen","supplied","","","",2,"0 1",23,5,0,"variable_no_gap",2,TRUE,"","ER",0.00785824924516315,0.00794512578796981
+"silva_moreira",246,"CH246","abdomen","abdomen","supplied","","","",3,"0 1 2",21,7,0,"variable_no_gap",6,TRUE,"","ER",0.00274407592287563,0.00277890724531286
+"silva_moreira",247,"CH247","abdomen","abdomen","supplied","","","",2,"0 1",20,8,0,"variable_no_gap",2,TRUE,"","ER",0.00202231241407047,0.00201849911362079
+"silva_moreira",248,"CH248","abdomen","abdomen","supplied","","","",3,"0 1 2",20,8,0,"variable_no_gap",6,TRUE,"","ER",0.00864753643940342,0.00877886916082694
+"silva_moreira",250,"CH250","abdomen","abdomen","supplied","","","",3,"0 1 2",20,8,0,"variable_no_gap",6,TRUE,"","ER",0.00595925716732916,0.00614449641994619
+"silva_moreira",251,"CH251","behaviour","behaviour","supplied","","","",2,"0 1",5,23,0,"variable_no_gap",2,TRUE,"","ER",0.00322383386524872,0.00333710946932651
+"silva_moreira",252,"CH252","behaviour","behaviour","supplied","","","",2,"0 1",5,23,0,"variable_no_gap",2,TRUE,"","ER",0.00322384488373578,0.00332927755036713
+"silva_moreira",254,"CH254","behaviour","behaviour","supplied","","","",2,"0 1",18,10,0,"variable_no_gap",2,TRUE,"","ER",0.00231680696231014,0.00236381554046597
+"silva_moreira",255,"CH255","behaviour","behaviour","supplied","","","",2,"0 1",17,11,0,"variable_no_gap",2,TRUE,"","ER",0.00238704810114255,0.00236737550362932
+"silva_moreira",256,"CH256","behaviour","behaviour","supplied","","","",2,"0 1",14,14,0,"variable_no_gap",2,TRUE,"","ER",0.00525588006272751,0.00529722518706832

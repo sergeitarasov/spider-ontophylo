@@ -8,4 +8,11 @@
 # Regenerate prepared binary objects and model checkpoints locally.
 data/processed/*.rds
 results/pilot/
+software/
+logs/
+results/reconstruction/**/*.rds
+results/reconstruction/*/fits/
+results/reconstruction/*/maps/
+results/validation/**/*.rds
+results/validation/*/fits/
 

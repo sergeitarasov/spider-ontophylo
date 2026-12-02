@@ -1,0 +1,3 @@
+"group","density","minimum_finite","maximum_finite","values","nonfinite_count","negative_count","finite_positive_mass","finite_negative_mass","negative_to_positive_mass"
+"abdomen","kernel",0.00149784548239728,14.1609043416842,33335,0,0,984.366787510408,0,0
+"abdomen","loess",0.00148471924474943,14.0055974171031,33335,0,0,984.432396142529,0,0

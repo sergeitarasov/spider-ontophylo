@@ -1,0 +1,12 @@
+Fixed nested-likelihood optimization sensitivity
+Plan frozen: 2026-12-01 17:09:59 UTC
+Union of successful ER-to-SYM, ER-to-ARD and SYM-to-ARD likelihood decreases exceeding 1e-6; exact-equivalent rows excluded.
+The trigger uses model-fit tables only; no downstream metric is used to select characters.
+The rule and restart count are frozen before examining validation fit outcomes.
+All flagged characters are included, including previously Q-excluded characters.
+Each character receives one fit_models call with nstarts=5 (five corHMM random restarts per distinct candidate).
+Models ER, SYM and ARD; binary SYM is recorded as equivalent to ER. Same tree, coding, seed, root=maddfitz, AICc and default rate bounds as primary.
+One attempted validation run per character; no automated reruns, repeat-until-success, or increasing the restart count.
+Outputs and checkpoints are separate. No validation fit replaces primary fits or maps; no automatic mapping changes.
+The audit is a necessary nesting check, not a proof of global optimization. Passing it does not establish convergence.
+Boundary estimates and the absence of backend convergence codes remain limitations for all characters, including unflagged ones.

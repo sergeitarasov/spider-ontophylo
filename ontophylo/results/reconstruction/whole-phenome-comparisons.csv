@@ -1,0 +1,9 @@
+"dataset","metric","method","n","r","p_nominal","p_bonferroni"
+"Savimatrix","Neff_plus","ordinary",4,0.684017457956049,0.315982542043951,1
+"Savimatrix","Neff_plus","linear_detrended",4,-0.0238701494734957,0.98480234741277,1
+"Savimatrix","Pc","ordinary",4,-0.590452588096695,0.409547411903305,1
+"Savimatrix","Pc","linear_detrended",4,-0.307634132655767,0.800925444016257,1
+"Silva-Moreira","Neff_plus","ordinary",5,-0.747644620557625,0.146281235074413,0.585124940297653
+"Silva-Moreira","Neff_plus","linear_detrended",5,0.774261960349277,0.225738039650723,0.902952158602894
+"Silva-Moreira","Pc","ordinary",5,0.751705957702389,0.142859012934508,0.571436051738034
+"Silva-Moreira","Pc","linear_detrended",5,0.845228207909445,0.154771792090555,0.619087168362221

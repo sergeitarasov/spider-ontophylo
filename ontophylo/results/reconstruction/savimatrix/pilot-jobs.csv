@@ -1,0 +1,5 @@
+"character_id","group","n_states","missing","gap","job_index"
+"CH003","male_palp",3,2,0,1
+"CH191","female_genitalia",2,3,0,2
+"CH201","prosoma",3,0,0,3
+"CH260","legs",2,2,0,4

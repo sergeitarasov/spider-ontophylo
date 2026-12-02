@@ -1,0 +1,7 @@
+"dataset","source_file","sha256"
+"savimatrix","results/reconstruction/savimatrix/inputs.rds","583cb202a7876d1e78076ca0844190737b12ebe8f74f0ad86c1bff81d5b0b919"
+"savimatrix","results/reconstruction/savimatrix/fit-summary.csv","5aab9d43fe43a9db2a52567cd951f071678961be786239d535132bd9e3bf1770"
+"savimatrix","results/reconstruction/savimatrix/model-comparison.csv","19d1a073f1334d9788f58e4927d6567e4d33c9ecb727e2d4bb4f8d315d4f0157"
+"silva_moreira","results/reconstruction/silva_moreira/inputs.rds","d37935a6d779b72591d0c3d69637a6fa2e6785f0352304295db60b66019287db"
+"silva_moreira","results/reconstruction/silva_moreira/fit-summary.csv","34bc0d9524758ee5f0af8840d46037de0ba90985b54f324a58ca5ef4b1896d4e"
+"silva_moreira","results/reconstruction/silva_moreira/model-comparison.csv","8edb4538c3a60ba6753413cbe91f7b39b86beb151895d7090ea119ae966579c9"

@@ -1,0 +1,3 @@
+"group","density","minimum_finite","maximum_finite","values","nonfinite_count","negative_count","finite_positive_mass","finite_negative_mass","negative_to_positive_mass"
+"female_genitalia","kernel",5.62287848249628,26.1108272196553,49797,0,0,18493.0922630617,0,0
+"female_genitalia","loess",5.65102330606143,25.8302546530436,49797,0,0,18492.7827567642,0,0

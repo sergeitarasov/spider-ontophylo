@@ -1,0 +1,7 @@
+Character diagnostics extracted from immutable saved branch counts; no fitting or mapping performed.
+Fitted mean Q exit rate = -mean(diag(Q)); one fitted value per character, not a map distribution.
+Mapped total changes = sum of branch counts per map; mapped tree rate = total changes / sum(tree edge lengths).
+Map intervals are empirical 2.5–97.5% conditional mapping ranges. SD and CV summarize the complete map distribution.
+Unmapped characters have undefined map statistics (NA), never invented zero histories. CV is undefined when its mean is zero.
+Preset exclusions: Q mean exit rate >1000 times the fitted-character median; mean mapped tree rate >Q3+10*IQR.
+Boundary estimates, unavailable convergence codes, nested likelihood violations and optimizer warnings are separate from rate-based exclusion decisions.

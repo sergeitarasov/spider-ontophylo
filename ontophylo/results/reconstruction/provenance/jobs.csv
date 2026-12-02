@@ -1,0 +1,42 @@
+date,dataset,stage,job_id,state,note
+2026-12-01,all,setup,3620211,COMPLETED,Roihu R 4.6.1; pinned package installation and synthetic fit/map passed
+2026-12-01,savimatrix,four_character_pilot,3620220,SUBMITTED,CH003 CH191 CH201 CH260; ER SYM ARD; 1000 maps each
+2026-12-01,savimatrix,244_character_fits,3620389,SUBMITTED,16 batches; four valid pilot fits reused
+2026-12-01,savimatrix,fit_qc,3620466,SUBMITTED,afterany fitting batches 3620389
+2026-12-01,savimatrix,235_character_mapping,3620613,SUBMITTED,16 batches; 13 Q outliers excluded by preset rule
+2026-12-01,savimatrix,maps_qc_and_summaries,3620631,SUBMITTED,afterany mapping batches 3620613
+2026-12-01,savimatrix,excluded_pilot_CH191,3620220_2,CANCELLED,Q exit rate 45.3158 > preset threshold 5.23056; partial maps preserved
+2026-12-01,savimatrix,continuous_pnhpp,3620665,SUBMITTED,"afterok primary and group-sensitivity summaries 3620631;100 maps,res500"
+2026-12-01,savimatrix,continuous_pnhpp_dependency,3620665,READY,Map collection passed; dependency changed to completed map batches 3620613; wrapper independently validates QC metadata
+2026-12-01,savimatrix,primary_and_group_sensitivity,3620631,COMPLETED,235000 maps checked; 231 retained characters; both summaries completed
+2026-12-01,savimatrix,continuous_pnhpp,3620665,FAILED,Map duration table validation; diagnostic scan follows without changing tolerance
+2026-12-01,silva_moreira,208_character_fits,3621173,SUBMITTED,16 independent-character batches
+2026-12-01,silva_moreira,fit_qc,3621291,SUBMITTED,afterany fitting batches 3621173
+2026-12-01,savimatrix,map_duration_diagnostic,3621174,SUBMITTED,Original tolerance retained; loader-only diagnostic scan
+2026-12-01,silva_moreira,fit_qc,3621291,COMPLETED,208 successful character fits; 8 Q outliers; 200 map jobs
+2026-12-01,silva_moreira,200_character_mapping,3621471,SUBMITTED,16 batches of 1000 maps per character
+2026-12-01,silva_moreira,maps_qc_and_summaries,3621472,SUBMITTED,afterany mapping batches 3621471
+2026-12-01,savimatrix,map_duration_diagnostic,3621174,FAILED,Located cancellation error in phytools terminal remainder; preserved diagnostic; counts correct
+2026-12-01,savimatrix,continuous_pnhpp_stable_terminal,3621536,SUBMITTED,Original maps preserved; documented stable terminal remainder within fixed relative tolerance
+2026-12-01,savimatrix,continuous_pnhpp_stable_terminal,3621536,FAILED,CH088/map_400 cancellation exceeds relative guard; continuous-rate inference did not start
+2026-12-01,savimatrix,continuous_pnhpp_Q_guard,3621715,SUBMITTED,Q-based floating-point envelope; stable terminal closure; full audit
+2026-12-01,silva_moreira,continuous_pnhpp_Q_guard,3621716,SUBMITTED,afterok 3621472; same numerical validation as Savimatrix
+2026-12-01,silva_moreira,200_character_mapping,3621471,COMPLETED,"200,000 maps; all 16 batches completed"
+2026-12-01,silva_moreira,maps_qc_and_summaries,3621472,COMPLETED,"200,000 maps; 193 retained characters; seven groups; summary complete"
+2026-12-01,both,fixed_five_restart_validation,3621727,SUBMITTED,Nine flagged characters; frozen 1e-6 likelihood nesting trigger; primary preserved
+2026-12-01,both,fixed_five_restart_collection,3621738,SUBMITTED,afterany 3621727
+2026-12-01,both,fixed_five_restart_validation,3621727,COMPLETED,All 9 models unchanged; 2 residual ARD nesting violations preserved
+2026-12-01,both,fixed_five_restart_collection,3621738,COMPLETED,Original fits and maps preserved
+2026-12-01,both,validation_selected_rate_comparison,3621779,SUBMITTED,Collector-only extraction from existing fixed-five-start fits
+2026-12-01,both,validation_selected_rate_comparison,3621779,COMPLETED,No model changes; maximum selected Q relative change 0.00028838
+2026-12-01,savimatrix,continuous_pnhpp_kernel_only,3622079,SUBMITTED,"Same PARAMO, res 500, bw.nrd Markov KDE and Gamma scaling; secondary LOESS omitted; separate pnhpp_kernel output"
+2026-12-01,silva_moreira,continuous_pnhpp_kernel_only,3622080,SUBMITTED,Same kernel-only adaptation; original paper failures preserved
+2026-12-01,savimatrix,kernel_plot_export,3622082,SUBMITTED,afterok 3622079; compact exact saved plotting fields
+2026-12-01,silva_moreira,kernel_plot_export,3622083,SUBMITTED,afterok 3622080; compact exact saved plotting fields
+2026-12-01,savimatrix,continuous_pnhpp_Q_guard,3621715,FAILED,6 of 7 units complete; abdomen has negative LOESS densities; original outputs retained
+2026-12-01,silva_moreira,continuous_pnhpp_Q_guard,3621716,FAILED,0 of 8 units complete; LOESS has insufficient observations on short branches; failures preserved
+2026-12-01,savimatrix,original_pnhpp_partial_export,3622087,COMPLETED,Six successful units; explicit partial labels; abdomen unavailable
+2026-12-01,silva_moreira,continuous_pnhpp_kernel_only,3622080,COMPLETED,All 8 units passed; nonnegative finite densities and correct integrated rates
+2026-12-01,silva_moreira,kernel_plot_export,3622083,COMPLETED,Compact exact plotting fields downloaded
+2026-12-01,savimatrix,continuous_pnhpp_kernel_only,3622079,COMPLETED,All 7 units passed; nonnegative finite densities and correct integrated rates
+2026-12-01,savimatrix,kernel_plot_export,3622082,COMPLETED,Compact exact plotting fields downloaded

@@ -1,0 +1,13 @@
+"variant","metric","comparison","method","n","df","r","p_nominal","reason","p_bonferroni"
+"primary","Neff_plus","whole_phenome_rate","ordinary",5,3,-0.747644620557625,0.146281235074413,"",0.585124940297653
+"primary","Neff_plus","whole_phenome_rate","linear_detrended",5,2,0.774261960349277,0.225738039650723,"",0.902952158602894
+"primary","Pc","whole_phenome_rate","ordinary",5,3,0.751705957702389,0.142859012934508,"",0.571436051738034
+"primary","Pc","whole_phenome_rate","linear_detrended",5,2,0.845228207909445,0.154771792090555,"",0.619087168362221
+"legacy_constant_include","Neff_plus","whole_phenome_rate","ordinary",5,3,-0.747644620557625,0.146281235074413,"",0.585124940297653
+"legacy_constant_include","Neff_plus","whole_phenome_rate","linear_detrended",5,2,0.774261960349277,0.225738039650723,"",0.902952158602894
+"legacy_constant_include","Pc","whole_phenome_rate","ordinary",5,3,0.751705957702389,0.142859012934508,"",0.571436051738034
+"legacy_constant_include","Pc","whole_phenome_rate","linear_detrended",5,2,0.845228207909445,0.154771792090555,"",0.619087168362221
+"strict_cutoff","Neff_plus","whole_phenome_rate","ordinary",5,3,-0.742314245001132,0.150808626989162,"",0.603234507956648
+"strict_cutoff","Neff_plus","whole_phenome_rate","linear_detrended",5,2,0.770244122799278,0.229755877200722,"",0.919023508802888
+"strict_cutoff","Pc","whole_phenome_rate","ordinary",5,3,0.760052512981341,0.135901400814677,"",0.543605603258708
+"strict_cutoff","Pc","whole_phenome_rate","linear_detrended",5,2,0.841167374837325,0.158832625162675,"",0.635330500650698

@@ -1,0 +1,7 @@
+"dataset","group1","group2","n","r","p_bonferroni"
+"Savimatrix","male_palp","prosoma",74,0.361161666041054,0.0235540722936807
+"Savimatrix","male_palp","female_palp",75,-0.355021583007217,0.0266325063055769
+"Savimatrix","male_palp","legs",75,-0.416233511490193,0.00305784255205779
+"Savimatrix","female_palp","legs",76,0.550735919383308,3.81232441682131e-06
+"Silva-Moreira","prosoma","legs",51,-0.452216189499718,0.0181407333224263
+"Silva-Moreira","legs","abdomen",50,0.549416375707366,0.000754716959884272

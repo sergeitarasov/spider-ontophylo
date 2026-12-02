@@ -8,6 +8,29 @@ delivery contains two separate datasets:
 | Savimatrix | 40 | 266 |
 | Silva-Moreira | 28 | 256 |
 
+The current [reconstruction workflow](analyses/reconstruction/README.md) runs on
+Roihu, starting with Savimatrix. It fits ER, SYM and ARD with FitzJohn root
+treatment and reconstructs body regions, the whole phenome, Neff+ and Pc. The
+user requested independent treatment of every character; `-` is treated as
+unknown for this analysis.
+
+The [combined results report](results/reconstruction/report.html) links the
+reconstructed trees, rates, Neff+, Pc and correlation tests for both datasets.
+The primary analyses retain 231 Savimatrix and 193 Silva-Moreira characters
+after the recorded exclusions. Savimatrix also includes cutoff and anatomical
+grouping sensitivities. Full stochastic histories remain on Roihu; compact
+results and figures are available here.
+
+The 2 December report update adds all-character rate statistics, distribution
+plots, significant-only correlation colours, and accelerated-branch trees.
+All 15 continuous reconstructions now pass the package LOESS checks at resolution
+4000 with reflected pseudodata. The original resolution-500 comparisons and
+remaining numerical warnings are retained. The [expanded PDF report](results/reconstruction/report-summary.pdf)
+includes the phenomic-unit and whole-phenome branch rates, marginal trajectories,
+Neff+, Pc, correlations, sensitivity analyses and reconstruction diagnostics;
+the [offline sharing ZIP](results/sharing/spider-ontophylo-report-2026-12-02.zip)
+contains the reports, figures and tables. Extract the ZIP and open `index.html`.
+
 ## Run
 
 In a fresh R session, install the project-local OntoPhylo build once:
@@ -69,13 +92,17 @@ ontophylo/
     metadata/            group assignments requiring review
     processed/           regenerated tree–matrix objects
   scripts/               setup, preparation, plotting, pilot
+  analyses/
+    reconstruction/      independent Mk fits, maps, rates, Neff+, Pc and Slurm jobs
   results/
     environment/         package versions and source provenance
     input-checks/        current checks and tree figures
     pilot/               created when a pilot runs; ignored by Git
+    reconstruction/      per-dataset reports, figures, tables and provenance
+    sharing/             portable report ZIP and checksum
 ```
 
-The superseded audits, reports, candidate taxon crosswalk and their scripts have
+The superseded input audits, candidate taxon crosswalk and their scripts have
 been removed. Current preparation has no dependency on earlier deliveries.
 
 ## Prepared inputs
@@ -110,7 +137,7 @@ See [summary.csv](results/input-checks/summary.csv) and
 Tree plots: [Savimatrix](results/input-checks/figures/savimatrix_paired_tree.pdf)
 and [Silva-Moreira](results/input-checks/figures/silva_moreira_paired_tree.pdf).
 
-## Before the full analysis
+## Character interpretation
 
 The supplied group ranges cover every character. `DataS1` is treated as
 Savimatrix, matching its 266 columns. Three assignments remain pending in
@@ -118,13 +145,16 @@ Savimatrix, matching its 266 columns. Three assignments remain pending in
 for abdomen, and CH225 for legs. Supplied groups remain in use until a row's
 `decision` is changed to `approved`; then rerun preparation.
 
-Silva-Moreira character definitions are still needed. Review applicability,
-dependencies and any composite characters before fitting the full matrices.
-Gap-free characters are pilot candidates, not a declaration of independence.
+Silva-Moreira character definitions are still unavailable. This limits character
+interpretation; the requested independent-character analysis proceeds without
+dependency-based merging or exclusions. Dependency-aware models would require
+separate annotation work.
 Savimatrix has one unscored and 17 single-state characters; Silva-Moreira has four
 unscored and 44 single-state characters. These remain in the prepared objects
-with flags. Larger state spaces also require a deliberate model choice.
+with flags. The full workflow compares ER, SYM and ARD using AICc and records
+models for which AICc is mathematically undefined as ineligible. Every exclusion
+and the two rate-QC filters are recorded in the reconstruction outputs.
 
-After character coding is settled, extend the pilot to model comparison and
-mapping, inspect fit and map diagnostics, then add anatomical amalgamation and
-rate summaries. Later analysis folders will be added when those stages begin.
+The requested independent-character analyses proceed with the supplied groups.
+Savimatrix additionally has a labelled group-reassignment sensitivity; it uses
+the same character histories and leaves the primary supplied assignments intact.

@@ -1,0 +1,5 @@
+"dataset","method","before_join_percent_of_maximum","refined_join_percent_of_maximum","before_event_retention_percent","refined_event_retention_percent"
+"Savimatrix","kernel",8.02686358128798,0.711774373451256,78.4972576321628,96.8762254704464
+"Savimatrix","loess",83.3642670752866,0.693365604034318,78.4972576321628,96.8762254704464
+"Silva-Moreira","kernel",7.28438970371664,0.469735649121934,86.0997580626218,98.108542973246
+"Silva-Moreira","loess",NA,0.501876489210129,NA,98.108542973246

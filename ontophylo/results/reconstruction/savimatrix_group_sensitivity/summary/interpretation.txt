@@ -1,0 +1,8 @@
+Primary relative acceleration: inclusive 95th percentile, constant vectors unclassified.
+Legacy constant-including and strict-cutoff results are labelled sensitivities.
+Branch tests reproduce log(rate+1e-6), z-scores, 1-99% filtering and Bonferroni.
+Nominal p-values assume independent observations; maps are not independent biological replicates.
+Temporal tests use complete 20-source-unit bins; detrended nominal df=n-3.
+No AR1 significance calibration was run: these trees provide only four or five complete bins.
+Neff+ versus whole-phenome rate extends the paper; all quantities share underlying character histories.
+Intervals are conditional on fitted models, trees, sampling and character/group definitions.

@@ -1,0 +1,13 @@
+"group","characters","maps","smoothing","bandwidth","seconds","status","file","warning","error"
+"male_palp",100,100,"kernel",5.69817817537524,87.715,"complete","male_palp.rds","The `x` argument of `as_tibble.matrix()` must have unique column names if
+`.name_repair` is omitted as of tibble 2.0.0.
+ℹ Using compatibility `.name_repair`.
+ℹ The deprecated feature was likely used in the ontophylo package.
+  Please report the issue at <https://github.com/diegosasso/ontophylo/issues>.",""
+"female_genitalia",24,100,"kernel",7.66569859689953,60.0229999999999,"complete","female_genitalia.rds","",""
+"prosoma",28,100,"kernel",7.31106509174988,62.316,"complete","prosoma.rds","",""
+"female_palp",6,100,"kernel",10.7640742634534,54.193,"complete","female_palp.rds","",""
+"legs",18,100,"kernel",7.59728055322741,58.338,"complete","legs.rds","",""
+"abdomen",12,100,"kernel",8.94628760561845,56.272,"complete","abdomen.rds","",""
+"behaviour",5,100,"kernel",9.45384202422134,53.947,"complete","behaviour.rds","",""
+"whole_phenome",193,100,"kernel",5.12420643008176,152.519,"complete","whole_phenome.rds","",""

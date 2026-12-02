@@ -1,0 +1,10 @@
+"dataset","character_id","group","n_states","primary_selected_model","primary_selected_boundary","q_outlier","job_index","nstarts","tolerance"
+"savimatrix","CH039","male_palp",2,"ER",FALSE,FALSE,1,5,1e-06
+"savimatrix","CH074","male_palp",2,"ER",FALSE,TRUE,2,5,1e-06
+"savimatrix","CH130","male_palp",2,"ER",FALSE,FALSE,3,5,1e-06
+"savimatrix","CH223","prosoma",3,"ER",FALSE,FALSE,4,5,1e-06
+"savimatrix","CH265","abdomen",2,"ER",FALSE,FALSE,5,5,1e-06
+"silva_moreira","CH052","male_palp",4,"ER",TRUE,TRUE,6,5,1e-06
+"silva_moreira","CH143","female_genitalia",3,"ER",FALSE,FALSE,7,5,1e-06
+"silva_moreira","CH195","female_palp",5,"ER",FALSE,FALSE,8,5,1e-06
+"silva_moreira","CH210","legs",2,"ER",FALSE,FALSE,9,5,1e-06

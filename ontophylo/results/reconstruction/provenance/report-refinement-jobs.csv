@@ -1,0 +1,11 @@
+job_id,dataset,purpose,state,exit_code,elapsed
+3635929,savimatrix,character diagnostics,COMPLETED,0:0,00:00:38
+3635930,silva_moreira,character diagnostics,COMPLETED,0:0,00:00:32
+3635955,savimatrix,pNHPP fixed 2x2 pilot,COMPLETED,0:0,00:05:41
+3635956,silva_moreira,pNHPP fixed 2x2 pilot,COMPLETED,0:0,00:04:43
+3636212,savimatrix,validated history cache,COMPLETED,0:0,00:03:53
+3636213,savimatrix,"pNHPP refinement array (7 units, max 4 concurrent)",COMPLETED,0:0,00:00:06 to 00:14:01 (individual tasks)
+3636214,savimatrix,refinement collection and validation,COMPLETED,0:0,00:00:11
+3636215,silva_moreira,validated history cache,COMPLETED,0:0,00:02:41
+3636216,silva_moreira,"pNHPP refinement array (8 units, max 4 concurrent)",COMPLETED,0:0,00:00:06 to 00:11:02 (individual tasks)
+3636217,silva_moreira,refinement collection and validation,COMPLETED,0:0,00:00:07

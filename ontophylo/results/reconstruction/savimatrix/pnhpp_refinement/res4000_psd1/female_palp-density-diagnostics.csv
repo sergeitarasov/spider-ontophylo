@@ -1,0 +1,3 @@
+"group","density","minimum_finite","maximum_finite","values","nonfinite_count","negative_count","finite_positive_mass","finite_negative_mass","negative_to_positive_mass"
+"female_palp","kernel",0.286381615842094,13.6093786485256,33335,0,0,2647.82430415901,0,0
+"female_palp","loess",0.286314895948423,13.5312211027337,33335,0,0,2647.89526471877,0,0

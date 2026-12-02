@@ -1,0 +1,11 @@
+Fixed five-restart validation: descriptive findings
+Flagged characters: 9
+Complete three-model records: 9
+Selected model changes: 0 among 9 evaluable selections
+Residual nested-likelihood violations: 2 among 17 evaluable comparisons
+Primary fits, maps, exclusions and reported phenomic metrics remain unchanged.
+Changed selection or fitted rates indicate optimization sensitivity; this audit does not automatically replace models or remap characters.
+Residual violations are reported without additional restarts. A passed nesting check does not demonstrate a global optimum.
+Backend convergence codes are not reported. Boundary estimates remain a broader limitation beyond the flagged set.
+savimatrix : primary selected boundary fits 21 of 248 ; boundary fits retained past Q screening 17 of 235
+silva_moreira : primary selected boundary fits 26 of 208 ; boundary fits retained past Q screening 24 of 200

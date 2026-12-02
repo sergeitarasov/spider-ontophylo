@@ -1,0 +1,3 @@
+"metric","present_primary_mean","present_strict_mean","present_reduction_percent","minimum_mean_difference","maximum_mean_difference","maximum_absolute_mean_difference","changed_map_trajectories","maps"
+"Neff_plus",1.06835860612913,1.05516609251357,1.23483945745151,0,0.0131925136155615,0.0131925136155615,39,1000
+"Pc",0.0448163265306122,0.044265306122449,1.2295081967213,0,0.000551020408163259,0.000551020408163259,53,1000
